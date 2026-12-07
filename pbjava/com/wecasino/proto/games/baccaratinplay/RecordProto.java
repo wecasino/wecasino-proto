@@ -28,23 +28,23 @@ public final class RecordProto {
       "es.baccaratinplay*A\n\013GameSubtype\022\035\n\031BACC" +
       "ARAT_TYPE_UNSPECIFIED\020\000\022\023\n\017BACCARAT_INPL" +
       "AY\020\017*D\n\014ResourceType\022\035\n\031RESOURCE_TYPE_UN" +
-      "SPECIFIED\020\000\022\n\n\006NORMAL\020\001\022\t\n\005EXTRA\020\002*\273\002\n\004S" +
+      "SPECIFIED\020\000\022\n\n\006NORMAL\020\001\022\t\n\005EXTRA\020\002*\313\002\n\004S" +
       "tep\022\024\n\020STEP_UNSPECIFIED\020\000\022\017\n\013ROUND_START" +
       "\020\001\022\022\n\016ROUND_FINISHED\020\002\022\023\n\017SHOW_FIRST_CAR" +
-      "D\020\003\022\017\n\013ROUND_BET_1\020\010\022\021\n\rNO_MORE_BET_1\020\t\022" +
-      "\021\n\rDEAL_PLAYER_1\020\n\022\017\n\013ROUND_BET_2\020\013\022\021\n\rN" +
-      "O_MORE_BET_2\020\014\022\021\n\rDEAL_BANKER_1\020\r\022\017\n\013ROU" +
-      "ND_BET_3\020\016\022\021\n\rNO_MORE_BET_3\020\017\022\017\n\013DEAL_NO" +
-      "RMAL\020\020\022\025\n\021DEAL_PLAYER_EXTRA\020\021\022\025\n\021DEAL_BA" +
-      "NKER_EXTRA\020\022\022\022\n\016DEALER_CONFIRM\020\023*8\n\010Game" +
-      "Seat\022\024\n\020SEAT_UNSPECIFIED\020\000\022\n\n\006PLAYER\020\002\022\n" +
-      "\n\006BANKER\020\003B\345\001\n\'com.wecasino.proto.games." +
-      "baccaratinplayB\013RecordProtoP\001Z<github.co" +
-      "m/wecasino/wecasino-proto/pbgo/games/bac" +
-      "caratinplay\242\002\003GBX\252\002\024Games.Baccaratinplay" +
-      "\312\002\024Games\\Baccaratinplay\342\002 Games\\Baccarat" +
-      "inplay\\GPBMetadata\352\002\025Games::Baccaratinpl" +
-      "ayb\006proto3"
+      "D\020\003\022\016\n\nPARE_CARDS\020\004\022\017\n\013ROUND_BET_1\020\010\022\021\n\r" +
+      "NO_MORE_BET_1\020\t\022\021\n\rDEAL_PLAYER_1\020\n\022\017\n\013RO" +
+      "UND_BET_2\020\013\022\021\n\rNO_MORE_BET_2\020\014\022\021\n\rDEAL_B" +
+      "ANKER_1\020\r\022\017\n\013ROUND_BET_3\020\016\022\021\n\rNO_MORE_BE" +
+      "T_3\020\017\022\017\n\013DEAL_NORMAL\020\020\022\025\n\021DEAL_PLAYER_EX" +
+      "TRA\020\021\022\025\n\021DEAL_BANKER_EXTRA\020\022\022\022\n\016DEALER_C" +
+      "ONFIRM\020\023*8\n\010GameSeat\022\024\n\020SEAT_UNSPECIFIED" +
+      "\020\000\022\n\n\006PLAYER\020\002\022\n\n\006BANKER\020\003B\345\001\n\'com.wecas" +
+      "ino.proto.games.baccaratinplayB\013RecordPr" +
+      "otoP\001Z<github.com/wecasino/wecasino-prot" +
+      "o/pbgo/games/baccaratinplay\242\002\003GBX\252\002\024Game" +
+      "s.Baccaratinplay\312\002\024Games\\Baccaratinplay\342" +
+      "\002 Games\\Baccaratinplay\\GPBMetadata\352\002\025Gam" +
+      "es::Baccaratinplayb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

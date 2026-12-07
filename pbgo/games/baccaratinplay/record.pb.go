@@ -151,7 +151,7 @@ const (
 	Step_ROUND_BET_3 Step = 14
 	// 第三輪停止下注
 	Step_NO_MORE_BET_3 Step = 15
-	// 開例牌
+	// 開例牌。可重複進入，每次只記閒 2 或莊 2 其中一張，直到兩張都有。閒 1、莊 1 各自已是獨立步驟。
 	Step_DEAL_NORMAL Step = 16
 	// 補閒家牌
 	Step_DEAL_PLAYER_EXTRA Step = 17
@@ -321,8 +321,8 @@ const file_games_baccaratinplay_record_proto_rawDesc = "" +
 	"\n" +
 	"\x06PLAYER\x10\x02\x12\n" +
 	"\n" +
-	"\x06BANKER\x10\x03B\xd6\x01\n" +
-	"\x18com.games.baccaratinplayB\vRecordProtoP\x01Z<github.com/wecasino/wecasino-proto/pbgo/games/baccaratinplay\xa2\x02\x03GBX\xaa\x02\x14Games.Baccaratinplay\xca\x02\x14Games\\Baccaratinplay\xe2\x02 Games\\Baccaratinplay\\GPBMetadata\xea\x02\x15Games::Baccaratinplayb\x06proto3"
+	"\x06BANKER\x10\x03B\xe5\x01\n" +
+	"'com.wecasino.proto.games.baccaratinplayB\vRecordProtoP\x01Z<github.com/wecasino/wecasino-proto/pbgo/games/baccaratinplay\xa2\x02\x03GBX\xaa\x02\x14Games.Baccaratinplay\xca\x02\x14Games\\Baccaratinplay\xe2\x02 Games\\Baccaratinplay\\GPBMetadata\xea\x02\x15Games::Baccaratinplayb\x06proto3"
 
 var (
 	file_games_baccaratinplay_record_proto_rawDescOnce sync.Once

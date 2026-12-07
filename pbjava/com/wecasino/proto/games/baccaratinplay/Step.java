@@ -47,6 +47,14 @@ public enum Step
   SHOW_FIRST_CARD(3),
   /**
    * <pre>
+   * 削牌。靴內第一局可重複進入，每次只帶一筆變動：掃進一張，或 Pitboss 一次移除多張。
+   * </pre>
+   *
+   * <code>PARE_CARDS = 4;</code>
+   */
+  PARE_CARDS(4),
+  /**
+   * <pre>
    * 第一輪開放下注
    * </pre>
    *
@@ -111,7 +119,7 @@ public enum Step
   NO_MORE_BET_3(15),
   /**
    * <pre>
-   * 開例牌
+   * 開例牌。可重複進入，每次只記閒 2 或莊 2 其中一張，直到兩張都有。閒 1、莊 1 各自已是獨立步驟。
    * </pre>
    *
    * <code>DEAL_NORMAL = 16;</code>
@@ -178,6 +186,14 @@ public enum Step
   public static final int SHOW_FIRST_CARD_VALUE = 3;
   /**
    * <pre>
+   * 削牌。靴內第一局可重複進入，每次只帶一筆變動：掃進一張，或 Pitboss 一次移除多張。
+   * </pre>
+   *
+   * <code>PARE_CARDS = 4;</code>
+   */
+  public static final int PARE_CARDS_VALUE = 4;
+  /**
+   * <pre>
    * 第一輪開放下注
    * </pre>
    *
@@ -242,7 +258,7 @@ public enum Step
   public static final int NO_MORE_BET_3_VALUE = 15;
   /**
    * <pre>
-   * 開例牌
+   * 開例牌。可重複進入，每次只記閒 2 或莊 2 其中一張，直到兩張都有。閒 1、莊 1 各自已是獨立步驟。
    * </pre>
    *
    * <code>DEAL_NORMAL = 16;</code>
@@ -302,6 +318,7 @@ public enum Step
       case 1: return ROUND_START;
       case 2: return ROUND_FINISHED;
       case 3: return SHOW_FIRST_CARD;
+      case 4: return PARE_CARDS;
       case 8: return ROUND_BET_1;
       case 9: return NO_MORE_BET_1;
       case 10: return DEAL_PLAYER_1;

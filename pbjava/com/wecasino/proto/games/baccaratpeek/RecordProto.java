@@ -28,22 +28,25 @@ public final class RecordProto {
       ".baccaratpeek*?\n\013GameSubtype\022\035\n\031BACCARAT" +
       "_TYPE_UNSPECIFIED\020\000\022\021\n\rBACCARAT_PEEK\020\010*D" +
       "\n\014ResourceType\022\035\n\031RESOURCE_TYPE_UNSPECIF" +
-      "IED\020\000\022\n\n\006NORMAL\020\001\022\t\n\005EXTRA\020\002*\262\002\n\004Step\022\024\n" +
+      "IED\020\000\022\n\n\006NORMAL\020\001\022\t\n\005EXTRA\020\002*\226\003\n\004Step\022\024\n" +
       "\020STEP_UNSPECIFIED\020\000\022\017\n\013ROUND_START\020\001\022\022\n\016" +
-      "ROUND_FINISHED\020\002\022\023\n\017SHOW_FIRST_CARD\020\003\022\r\n" +
-      "\tROUND_BET\020\010\022\017\n\013NO_MORE_BET\020\t\022\017\n\013PEEK_NO" +
-      "RMAL\020\016\022\017\n\013SHOW_NORMAL\020\017\022\025\n\021PEEK_PLAYER_E" +
-      "XTRA\020\021\022\025\n\021SHOW_PLAYER_EXTRA\020\022\022\025\n\021PEEK_BA" +
-      "NKER_EXTRA\020\025\022\025\n\021SHOW_BANKER_EXTRA\020\026\022\022\n\016D" +
-      "EALER_CONFIRM\020\027\022\023\n\017PEEK_BOTH_EXTRA\020\034\022\023\n\017" +
-      "SHOW_BOTH_EXTRA\020\035*8\n\010GameSeat\022\024\n\020SEAT_UN" +
-      "SPECIFIED\020\000\022\n\n\006PLAYER\020\002\022\n\n\006BANKER\020\003B\331\001\n%" +
-      "com.wecasino.proto.games.baccaratpeekB\013R" +
-      "ecordProtoP\001Z:github.com/wecasino/wecasi" +
-      "no-proto/pbgo/games/baccaratpeek\242\002\003GBX\252\002" +
-      "\022Games.Baccaratpeek\312\002\022Games\\Baccaratpeek" +
-      "\342\002\036Games\\Baccaratpeek\\GPBMetadata\352\002\023Game" +
-      "s::Baccaratpeekb\006proto3"
+      "ROUND_FINISHED\020\002\022\023\n\017SHOW_FIRST_CARD\020\003\022\016\n" +
+      "\nPARE_CARDS\020\004\022\r\n\tROUND_BET\020\010\022\017\n\013NO_MORE_" +
+      "BET\020\t\022\017\n\013DEAL_NORMAL\020\n\022\017\n\013PEEK_NORMAL\020\016\022" +
+      "\017\n\013SHOW_NORMAL\020\017\022\025\n\021DEAL_PLAYER_EXTRA\020\020\022" +
+      "\025\n\021PEEK_PLAYER_EXTRA\020\021\022\025\n\021SHOW_PLAYER_EX" +
+      "TRA\020\022\022\025\n\021DEAL_BANKER_EXTRA\020\024\022\025\n\021PEEK_BAN" +
+      "KER_EXTRA\020\025\022\025\n\021SHOW_BANKER_EXTRA\020\026\022\022\n\016DE" +
+      "ALER_CONFIRM\020\027\022\023\n\017DEAL_BOTH_EXTRA\020\030\022\023\n\017P" +
+      "EEK_BOTH_EXTRA\020\034\022\023\n\017SHOW_BOTH_EXTRA\020\035*8\n" +
+      "\010GameSeat\022\024\n\020SEAT_UNSPECIFIED\020\000\022\n\n\006PLAYE" +
+      "R\020\002\022\n\n\006BANKER\020\003B\331\001\n%com.wecasino.proto.g" +
+      "ames.baccaratpeekB\013RecordProtoP\001Z:github" +
+      ".com/wecasino/wecasino-proto/pbgo/games/" +
+      "baccaratpeek\242\002\003GBX\252\002\022Games.Baccaratpeek\312" +
+      "\002\022Games\\Baccaratpeek\342\002\036Games\\Baccaratpee" +
+      "k\\GPBMetadata\352\002\023Games::Baccaratpeekb\006pro" +
+      "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

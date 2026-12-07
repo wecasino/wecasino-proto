@@ -47,6 +47,14 @@ public enum Step
   SHOW_FIRST_CARD(3),
   /**
    * <pre>
+   * 削牌。靴內第一局可重複進入，每次只帶一筆變動：掃進一張，或 Pitboss 一次移除多張。
+   * </pre>
+   *
+   * <code>PARE_CARDS = 4;</code>
+   */
+  PARE_CARDS(4),
+  /**
+   * <pre>
    * 開放下注
    * </pre>
    *
@@ -63,7 +71,15 @@ public enum Step
   NO_MORE_BET(9),
   /**
    * <pre>
-   * 瞇牌例牌
+   * 發例牌。可重複進入，每次只帶一張範圍內的新牌（閒 1、莊 1、閒 2、莊 2）。補牌不算。四張齊才離開。
+   * </pre>
+   *
+   * <code>DEAL_NORMAL = 10;</code>
+   */
+  DEAL_NORMAL(10),
+  /**
+   * <pre>
+   * 瞇牌例牌。不讀牌、不改牌，只通知下游開始咪牌。
    * </pre>
    *
    * <code>PEEK_NORMAL = 14;</code>
@@ -71,7 +87,7 @@ public enum Step
   PEEK_NORMAL(14),
   /**
    * <pre>
-   * 瞇牌公布例牌
+   * 公布例牌。維持倒數與公布。
    * </pre>
    *
    * <code>SHOW_NORMAL = 15;</code>
@@ -79,7 +95,15 @@ public enum Step
   SHOW_NORMAL(15),
   /**
    * <pre>
-   * 瞇牌閒家補牌
+   * 發閒家補牌。可重複進入，每次只帶一張閒補，有牌才離開。
+   * </pre>
+   *
+   * <code>DEAL_PLAYER_EXTRA = 16;</code>
+   */
+  DEAL_PLAYER_EXTRA(16),
+  /**
+   * <pre>
+   * 瞇牌閒家補牌。不讀牌、不改牌，只通知下游開始咪牌。
    * </pre>
    *
    * <code>PEEK_PLAYER_EXTRA = 17;</code>
@@ -87,7 +111,7 @@ public enum Step
   PEEK_PLAYER_EXTRA(17),
   /**
    * <pre>
-   * 瞇牌公布閒家補牌
+   * 公布閒家補牌。維持倒數與公布。
    * </pre>
    *
    * <code>SHOW_PLAYER_EXTRA = 18;</code>
@@ -95,7 +119,15 @@ public enum Step
   SHOW_PLAYER_EXTRA(18),
   /**
    * <pre>
-   * 瞇牌莊家補牌
+   * 發莊家補牌。可重複進入，每次只帶一張莊補，有牌才離開。
+   * </pre>
+   *
+   * <code>DEAL_BANKER_EXTRA = 20;</code>
+   */
+  DEAL_BANKER_EXTRA(20),
+  /**
+   * <pre>
+   * 瞇牌莊家補牌。不讀牌、不改牌，只通知下游開始咪牌。
    * </pre>
    *
    * <code>PEEK_BANKER_EXTRA = 21;</code>
@@ -103,19 +135,31 @@ public enum Step
   PEEK_BANKER_EXTRA(21),
   /**
    * <pre>
-   * 瞇牌公布莊家補牌
+   * 公布莊家補牌。維持倒數與公布。
    * </pre>
    *
    * <code>SHOW_BANKER_EXTRA = 22;</code>
    */
   SHOW_BANKER_EXTRA(22),
   /**
+   * <pre>
+   * 荷官確認
+   * </pre>
+   *
    * <code>DEALER_CONFIRM = 23;</code>
    */
   DEALER_CONFIRM(23),
   /**
    * <pre>
-   * 瞇牌莊閒同時補牌
+   * 發莊閒同時補牌。可重複進入，每次只帶一張補牌，閒補與莊補都有才離開。
+   * </pre>
+   *
+   * <code>DEAL_BOTH_EXTRA = 24;</code>
+   */
+  DEAL_BOTH_EXTRA(24),
+  /**
+   * <pre>
+   * 瞇牌莊閒同時補牌。不讀牌、不改牌，只通知下游開始咪牌。
    * </pre>
    *
    * <code>PEEK_BOTH_EXTRA = 28;</code>
@@ -123,7 +167,7 @@ public enum Step
   PEEK_BOTH_EXTRA(28),
   /**
    * <pre>
-   * 瞇牌公布莊閒補牌
+   * 公布莊閒同時補牌。維持倒數與公布。
    * </pre>
    *
    * <code>SHOW_BOTH_EXTRA = 29;</code>
@@ -166,6 +210,14 @@ public enum Step
   public static final int SHOW_FIRST_CARD_VALUE = 3;
   /**
    * <pre>
+   * 削牌。靴內第一局可重複進入，每次只帶一筆變動：掃進一張，或 Pitboss 一次移除多張。
+   * </pre>
+   *
+   * <code>PARE_CARDS = 4;</code>
+   */
+  public static final int PARE_CARDS_VALUE = 4;
+  /**
+   * <pre>
    * 開放下注
    * </pre>
    *
@@ -182,7 +234,15 @@ public enum Step
   public static final int NO_MORE_BET_VALUE = 9;
   /**
    * <pre>
-   * 瞇牌例牌
+   * 發例牌。可重複進入，每次只帶一張範圍內的新牌（閒 1、莊 1、閒 2、莊 2）。補牌不算。四張齊才離開。
+   * </pre>
+   *
+   * <code>DEAL_NORMAL = 10;</code>
+   */
+  public static final int DEAL_NORMAL_VALUE = 10;
+  /**
+   * <pre>
+   * 瞇牌例牌。不讀牌、不改牌，只通知下游開始咪牌。
    * </pre>
    *
    * <code>PEEK_NORMAL = 14;</code>
@@ -190,7 +250,7 @@ public enum Step
   public static final int PEEK_NORMAL_VALUE = 14;
   /**
    * <pre>
-   * 瞇牌公布例牌
+   * 公布例牌。維持倒數與公布。
    * </pre>
    *
    * <code>SHOW_NORMAL = 15;</code>
@@ -198,7 +258,15 @@ public enum Step
   public static final int SHOW_NORMAL_VALUE = 15;
   /**
    * <pre>
-   * 瞇牌閒家補牌
+   * 發閒家補牌。可重複進入，每次只帶一張閒補，有牌才離開。
+   * </pre>
+   *
+   * <code>DEAL_PLAYER_EXTRA = 16;</code>
+   */
+  public static final int DEAL_PLAYER_EXTRA_VALUE = 16;
+  /**
+   * <pre>
+   * 瞇牌閒家補牌。不讀牌、不改牌，只通知下游開始咪牌。
    * </pre>
    *
    * <code>PEEK_PLAYER_EXTRA = 17;</code>
@@ -206,7 +274,7 @@ public enum Step
   public static final int PEEK_PLAYER_EXTRA_VALUE = 17;
   /**
    * <pre>
-   * 瞇牌公布閒家補牌
+   * 公布閒家補牌。維持倒數與公布。
    * </pre>
    *
    * <code>SHOW_PLAYER_EXTRA = 18;</code>
@@ -214,7 +282,15 @@ public enum Step
   public static final int SHOW_PLAYER_EXTRA_VALUE = 18;
   /**
    * <pre>
-   * 瞇牌莊家補牌
+   * 發莊家補牌。可重複進入，每次只帶一張莊補，有牌才離開。
+   * </pre>
+   *
+   * <code>DEAL_BANKER_EXTRA = 20;</code>
+   */
+  public static final int DEAL_BANKER_EXTRA_VALUE = 20;
+  /**
+   * <pre>
+   * 瞇牌莊家補牌。不讀牌、不改牌，只通知下游開始咪牌。
    * </pre>
    *
    * <code>PEEK_BANKER_EXTRA = 21;</code>
@@ -222,19 +298,31 @@ public enum Step
   public static final int PEEK_BANKER_EXTRA_VALUE = 21;
   /**
    * <pre>
-   * 瞇牌公布莊家補牌
+   * 公布莊家補牌。維持倒數與公布。
    * </pre>
    *
    * <code>SHOW_BANKER_EXTRA = 22;</code>
    */
   public static final int SHOW_BANKER_EXTRA_VALUE = 22;
   /**
+   * <pre>
+   * 荷官確認
+   * </pre>
+   *
    * <code>DEALER_CONFIRM = 23;</code>
    */
   public static final int DEALER_CONFIRM_VALUE = 23;
   /**
    * <pre>
-   * 瞇牌莊閒同時補牌
+   * 發莊閒同時補牌。可重複進入，每次只帶一張補牌，閒補與莊補都有才離開。
+   * </pre>
+   *
+   * <code>DEAL_BOTH_EXTRA = 24;</code>
+   */
+  public static final int DEAL_BOTH_EXTRA_VALUE = 24;
+  /**
+   * <pre>
+   * 瞇牌莊閒同時補牌。不讀牌、不改牌，只通知下游開始咪牌。
    * </pre>
    *
    * <code>PEEK_BOTH_EXTRA = 28;</code>
@@ -242,7 +330,7 @@ public enum Step
   public static final int PEEK_BOTH_EXTRA_VALUE = 28;
   /**
    * <pre>
-   * 瞇牌公布莊閒補牌
+   * 公布莊閒同時補牌。維持倒數與公布。
    * </pre>
    *
    * <code>SHOW_BOTH_EXTRA = 29;</code>
@@ -278,15 +366,20 @@ public enum Step
       case 1: return ROUND_START;
       case 2: return ROUND_FINISHED;
       case 3: return SHOW_FIRST_CARD;
+      case 4: return PARE_CARDS;
       case 8: return ROUND_BET;
       case 9: return NO_MORE_BET;
+      case 10: return DEAL_NORMAL;
       case 14: return PEEK_NORMAL;
       case 15: return SHOW_NORMAL;
+      case 16: return DEAL_PLAYER_EXTRA;
       case 17: return PEEK_PLAYER_EXTRA;
       case 18: return SHOW_PLAYER_EXTRA;
+      case 20: return DEAL_BANKER_EXTRA;
       case 21: return PEEK_BANKER_EXTRA;
       case 22: return SHOW_BANKER_EXTRA;
       case 23: return DEALER_CONFIRM;
+      case 24: return DEAL_BOTH_EXTRA;
       case 28: return PEEK_BOTH_EXTRA;
       case 29: return SHOW_BOTH_EXTRA;
       default: return null;

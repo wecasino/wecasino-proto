@@ -139,22 +139,31 @@ const (
 	Step_ROUND_BET Step = 8
 	// 停止下注
 	Step_NO_MORE_BET Step = 9
-	// 瞇牌例牌
+	// 發例牌。可重複進入，每次只帶一張範圍內的新牌（閒 1、莊 1、閒 2、莊 2）。補牌不算。四張齊才離開。
+	Step_DEAL_NORMAL Step = 10
+	// 瞇牌例牌。不讀牌、不改牌，只通知下游開始咪牌。
 	Step_PEEK_NORMAL Step = 14
-	// 瞇牌公布例牌
+	// 公布例牌。維持倒數與公布。
 	Step_SHOW_NORMAL Step = 15
-	// 瞇牌閒家補牌
+	// 發閒家補牌。可重複進入，每次只帶一張閒補，有牌才離開。
+	Step_DEAL_PLAYER_EXTRA Step = 16
+	// 瞇牌閒家補牌。不讀牌、不改牌，只通知下游開始咪牌。
 	Step_PEEK_PLAYER_EXTRA Step = 17
-	// 瞇牌公布閒家補牌
+	// 公布閒家補牌。維持倒數與公布。
 	Step_SHOW_PLAYER_EXTRA Step = 18
-	// 瞇牌莊家補牌
+	// 發莊家補牌。可重複進入，每次只帶一張莊補，有牌才離開。
+	Step_DEAL_BANKER_EXTRA Step = 20
+	// 瞇牌莊家補牌。不讀牌、不改牌，只通知下游開始咪牌。
 	Step_PEEK_BANKER_EXTRA Step = 21
-	// 瞇牌公布莊家補牌
+	// 公布莊家補牌。維持倒數與公布。
 	Step_SHOW_BANKER_EXTRA Step = 22
-	Step_DEALER_CONFIRM    Step = 23
-	// 瞇牌莊閒同時補牌
+	// 荷官確認
+	Step_DEALER_CONFIRM Step = 23
+	// 發莊閒同時補牌。可重複進入，每次只帶一張補牌，閒補與莊補都有才離開。
+	Step_DEAL_BOTH_EXTRA Step = 24
+	// 瞇牌莊閒同時補牌。不讀牌、不改牌，只通知下游開始咪牌。
 	Step_PEEK_BOTH_EXTRA Step = 28
-	// 瞇牌公布莊閒補牌
+	// 公布莊閒同時補牌。維持倒數與公布。
 	Step_SHOW_BOTH_EXTRA Step = 29
 )
 
@@ -168,13 +177,17 @@ var (
 		4:  "PARE_CARDS",
 		8:  "ROUND_BET",
 		9:  "NO_MORE_BET",
+		10: "DEAL_NORMAL",
 		14: "PEEK_NORMAL",
 		15: "SHOW_NORMAL",
+		16: "DEAL_PLAYER_EXTRA",
 		17: "PEEK_PLAYER_EXTRA",
 		18: "SHOW_PLAYER_EXTRA",
+		20: "DEAL_BANKER_EXTRA",
 		21: "PEEK_BANKER_EXTRA",
 		22: "SHOW_BANKER_EXTRA",
 		23: "DEALER_CONFIRM",
+		24: "DEAL_BOTH_EXTRA",
 		28: "PEEK_BOTH_EXTRA",
 		29: "SHOW_BOTH_EXTRA",
 	}
@@ -186,13 +199,17 @@ var (
 		"PARE_CARDS":        4,
 		"ROUND_BET":         8,
 		"NO_MORE_BET":       9,
+		"DEAL_NORMAL":       10,
 		"PEEK_NORMAL":       14,
 		"SHOW_NORMAL":       15,
+		"DEAL_PLAYER_EXTRA": 16,
 		"PEEK_PLAYER_EXTRA": 17,
 		"SHOW_PLAYER_EXTRA": 18,
+		"DEAL_BANKER_EXTRA": 20,
 		"PEEK_BANKER_EXTRA": 21,
 		"SHOW_BANKER_EXTRA": 22,
 		"DEALER_CONFIRM":    23,
+		"DEAL_BOTH_EXTRA":   24,
 		"PEEK_BOTH_EXTRA":   28,
 		"SHOW_BOTH_EXTRA":   29,
 	}
@@ -290,7 +307,7 @@ const file_games_baccaratpeek_record_proto_rawDesc = "" +
 	"\x19RESOURCE_TYPE_UNSPECIFIED\x10\x00\x12\n" +
 	"\n" +
 	"\x06NORMAL\x10\x01\x12\t\n" +
-	"\x05EXTRA\x10\x02*\xc2\x02\n" +
+	"\x05EXTRA\x10\x02*\x96\x03\n" +
 	"\x04Step\x12\x14\n" +
 	"\x10STEP_UNSPECIFIED\x10\x00\x12\x0f\n" +
 	"\vROUND_START\x10\x01\x12\x12\n" +
@@ -300,13 +317,18 @@ const file_games_baccaratpeek_record_proto_rawDesc = "" +
 	"PARE_CARDS\x10\x04\x12\r\n" +
 	"\tROUND_BET\x10\b\x12\x0f\n" +
 	"\vNO_MORE_BET\x10\t\x12\x0f\n" +
+	"\vDEAL_NORMAL\x10\n" +
+	"\x12\x0f\n" +
 	"\vPEEK_NORMAL\x10\x0e\x12\x0f\n" +
 	"\vSHOW_NORMAL\x10\x0f\x12\x15\n" +
+	"\x11DEAL_PLAYER_EXTRA\x10\x10\x12\x15\n" +
 	"\x11PEEK_PLAYER_EXTRA\x10\x11\x12\x15\n" +
 	"\x11SHOW_PLAYER_EXTRA\x10\x12\x12\x15\n" +
+	"\x11DEAL_BANKER_EXTRA\x10\x14\x12\x15\n" +
 	"\x11PEEK_BANKER_EXTRA\x10\x15\x12\x15\n" +
 	"\x11SHOW_BANKER_EXTRA\x10\x16\x12\x12\n" +
 	"\x0eDEALER_CONFIRM\x10\x17\x12\x13\n" +
+	"\x0fDEAL_BOTH_EXTRA\x10\x18\x12\x13\n" +
 	"\x0fPEEK_BOTH_EXTRA\x10\x1c\x12\x13\n" +
 	"\x0fSHOW_BOTH_EXTRA\x10\x1d*8\n" +
 	"\bGameSeat\x12\x14\n" +
