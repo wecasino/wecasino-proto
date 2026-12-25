@@ -391,69 +391,69 @@ public final class ProviderProto {
       "\022\031\n\025NOTIFY_ROUND_PLAYBACK\020\023\022#\n\037NOTIFY_RO" +
       "UND_CANCEL_AFTER_ROUND\020\024\022#\n\037NOTIFY_ROUND" +
       "_MODIFY_AFTER_ROUND\020\025\022#\n\037NOTIFY_ROUND_FI" +
-      "NISH_AFTER_ROUND\020\026*\225\002\n\020GameProvideState\022" +
+      "NISH_AFTER_ROUND\020\026*\227\002\n\020GameProvideState\022" +
       "\"\n\036GAME_PROVIDE_STATE_UNSPECIFIED\020\000\022\032\n\026G" +
       "AME_PROVIDE_AVAILABLE\020\001\022$\n GAME_PROVIDE_" +
       "MAINTEN_AFTER_ROUND\020\002\022\037\n\033GAME_PROVIDE_IN" +
       "_MAINTENANCE\020\003\022\"\n\036GAME_PROVIDE_CLOSE_AFT" +
       "ER_ROUND\020\004\022\026\n\022GAME_PROVIDE_CLOSE\020\005\022&\n\"GA" +
-      "ME_PROVIDE_AVAILABLE_AFTER_ROUND\020\006\022\026\n\022GA" +
-      "ME_PROVIDE_PAUSE\020\0072\302\t\n\023RecorderReadServi" +
-      "ce\022e\n\nListShifts\022\034.recorder.ListRecordsR" +
-      "equest\032\034.recorder.ListShiftsResponse\"\033\202\323" +
-      "\344\223\002\025\022\023/v1/recorder/shifts\022[\n\010GetShift\022\024." +
-      "recorder.GetRequest\032\025.recorder.ShiftReco" +
-      "rd\"\"\202\323\344\223\002\034\022\032/v1/recorder/shifts/{code}\022p" +
-      "\n\017GetCurrentShift\022!.recorder.GetCurrentR" +
-      "ecordRequest\032\025.recorder.ShiftRecord\"#\202\323\344" +
-      "\223\002\035\022\033/v1/recorder/shifts:current\022g\n\010List" +
-      "Shoe\022\034.recorder.ListRecordsRequest\032!.rec" +
-      "order.ListShoesRecordResponse\"\032\202\323\344\223\002\024\022\022/" +
-      "v1/provider/shoes\022X\n\007GetShoe\022\024.recorder." +
-      "GetRequest\032\024.recorder.ShoeRecord\"!\202\323\344\223\002\033" +
-      "\022\031/v1/recorder/shoes/{code}\022m\n\016GetCurren" +
-      "tShoe\022!.recorder.GetCurrentRecordRequest" +
-      "\032\024.recorder.ShoeRecord\"\"\202\323\344\223\002\034\022\032/v1/reco" +
-      "rder/shoes:current\022\205\001\n\017GetRoundsByShoe\022 " +
-      ".recorder.GetRoundsByShoeRequest\032!.recor" +
-      "der.GetRoundsByShoeResponse\"-\202\323\344\223\002\'\022%/v1" +
-      "/recorder/shoes/{shoe_code}/rounds\022k\n\nLi" +
-      "stRounds\022\034.recorder.ListRecordsRequest\032\"" +
-      ".recorder.ListRoundsRecordResponse\"\033\202\323\344\223" +
-      "\002\025\022\023/v1/provider/rounds\022[\n\010GetRound\022\024.re" +
-      "corder.GetRequest\032\025.recorder.RoundRecord" +
-      "\"\"\202\323\344\223\002\034\022\032/v1/recorder/rounds/{code}\022p\n\017" +
-      "GetCurrentRound\022!.recorder.GetCurrentRec" +
-      "ordRequest\032\025.recorder.RoundRecord\"#\202\323\344\223\002" +
-      "\035\022\033/v1/recorder/rounds:current\022\177\n\020GetPla" +
-      "yBackRound\022!.recorder.GetRoundPlayBackRe" +
-      "quest\032\".recorder.GetRoundPlayBackRespons" +
-      "e\"$\202\323\344\223\002\036\022\034/v1/recorder/playback/{code}2" +
-      "\240\006\n\017ProviderService\022`\n\tListGames\022\032.recor" +
-      "der.ListGamesRequest\032\033.recorder.ListGame" +
-      "sResponse\"\032\202\323\344\223\002\024\022\022/v1/provider/games\022Z\n" +
-      "\010GetGames\022\024.recorder.GetRequest\032\025.record" +
-      "er.GameProvide\"!\202\323\344\223\002\033\022\031/v1/provider/gam" +
-      "es/{code}\022s\n\nVerifyGame\022\033.recorder.Verif" +
-      "yGameRequest\032\026.google.protobuf.Empty\"0\202\323" +
-      "\344\223\002*\"%/v1/provider/games/{game_code}:ver" +
-      "ify:\001*\022\205\001\n\020InputLuckyRecord\022!.recorder.I" +
-      "nputLuckyRecordRequest\032\".recorder.InputL" +
-      "uckyRecordResponse\"*\202\323\344\223\002$\"\037/v1/provider" +
-      "/luckyRecords/input:\001*\022\212\001\n\023GamblerInstru" +
-      "ctions\022$.recorder.GamblerInstructionsReq" +
-      "uest\032\025.recorder.RoundRecord\"6\202\323\344\223\0020\"+/v1" +
-      "/provider/games/{game_code}:instructions" +
-      ":\001*\022k\n\013ListDealers\022\034.recorder.ListDealer" +
-      "sRequest\032\035.recorder.ListDealersResponse\"" +
-      "\037\202\323\344\223\002\031\"\024/v1/provider/dealers:\001*\022X\n\tGetD" +
-      "ealer\022\024.recorder.GetRequest\032\020.recorder.D" +
-      "ealer\"#\202\323\344\223\002\035\022\033/v1/provider/dealers/{cod" +
-      "e}B\236\001\n\033com.wecasino.proto.recorderB\rProv" +
-      "iderProtoP\001Z0github.com/wecasino/wecasin" +
-      "o-proto/pbgo/recorder\242\002\003RXX\252\002\010Recorder\312\002" +
-      "\010Recorder\342\002\024Recorder\\GPBMetadata\352\002\010Recor" +
-      "derb\006proto3"
+      "ME_PROVIDE_AVAILABLE_AFTER_ROUND\020\006\022\030\n\024GA" +
+      "ME_PROVIDE_STANDBY\020\0072\302\t\n\023RecorderReadSer" +
+      "vice\022e\n\nListShifts\022\034.recorder.ListRecord" +
+      "sRequest\032\034.recorder.ListShiftsResponse\"\033" +
+      "\202\323\344\223\002\025\022\023/v1/recorder/shifts\022[\n\010GetShift\022" +
+      "\024.recorder.GetRequest\032\025.recorder.ShiftRe" +
+      "cord\"\"\202\323\344\223\002\034\022\032/v1/recorder/shifts/{code}" +
+      "\022p\n\017GetCurrentShift\022!.recorder.GetCurren" +
+      "tRecordRequest\032\025.recorder.ShiftRecord\"#\202" +
+      "\323\344\223\002\035\022\033/v1/recorder/shifts:current\022g\n\010Li" +
+      "stShoe\022\034.recorder.ListRecordsRequest\032!.r" +
+      "ecorder.ListShoesRecordResponse\"\032\202\323\344\223\002\024\022" +
+      "\022/v1/provider/shoes\022X\n\007GetShoe\022\024.recorde" +
+      "r.GetRequest\032\024.recorder.ShoeRecord\"!\202\323\344\223" +
+      "\002\033\022\031/v1/recorder/shoes/{code}\022m\n\016GetCurr" +
+      "entShoe\022!.recorder.GetCurrentRecordReque" +
+      "st\032\024.recorder.ShoeRecord\"\"\202\323\344\223\002\034\022\032/v1/re" +
+      "corder/shoes:current\022\205\001\n\017GetRoundsByShoe" +
+      "\022 .recorder.GetRoundsByShoeRequest\032!.rec" +
+      "order.GetRoundsByShoeResponse\"-\202\323\344\223\002\'\022%/" +
+      "v1/recorder/shoes/{shoe_code}/rounds\022k\n\n" +
+      "ListRounds\022\034.recorder.ListRecordsRequest" +
+      "\032\".recorder.ListRoundsRecordResponse\"\033\202\323" +
+      "\344\223\002\025\022\023/v1/provider/rounds\022[\n\010GetRound\022\024." +
+      "recorder.GetRequest\032\025.recorder.RoundReco" +
+      "rd\"\"\202\323\344\223\002\034\022\032/v1/recorder/rounds/{code}\022p" +
+      "\n\017GetCurrentRound\022!.recorder.GetCurrentR" +
+      "ecordRequest\032\025.recorder.RoundRecord\"#\202\323\344" +
+      "\223\002\035\022\033/v1/recorder/rounds:current\022\177\n\020GetP" +
+      "layBackRound\022!.recorder.GetRoundPlayBack" +
+      "Request\032\".recorder.GetRoundPlayBackRespo" +
+      "nse\"$\202\323\344\223\002\036\022\034/v1/recorder/playback/{code" +
+      "}2\240\006\n\017ProviderService\022`\n\tListGames\022\032.rec" +
+      "order.ListGamesRequest\032\033.recorder.ListGa" +
+      "mesResponse\"\032\202\323\344\223\002\024\022\022/v1/provider/games\022" +
+      "Z\n\010GetGames\022\024.recorder.GetRequest\032\025.reco" +
+      "rder.GameProvide\"!\202\323\344\223\002\033\022\031/v1/provider/g" +
+      "ames/{code}\022s\n\nVerifyGame\022\033.recorder.Ver" +
+      "ifyGameRequest\032\026.google.protobuf.Empty\"0" +
+      "\202\323\344\223\002*\"%/v1/provider/games/{game_code}:v" +
+      "erify:\001*\022\205\001\n\020InputLuckyRecord\022!.recorder" +
+      ".InputLuckyRecordRequest\032\".recorder.Inpu" +
+      "tLuckyRecordResponse\"*\202\323\344\223\002$\"\037/v1/provid" +
+      "er/luckyRecords/input:\001*\022\212\001\n\023GamblerInst" +
+      "ructions\022$.recorder.GamblerInstructionsR" +
+      "equest\032\025.recorder.RoundRecord\"6\202\323\344\223\0020\"+/" +
+      "v1/provider/games/{game_code}:instructio" +
+      "ns:\001*\022k\n\013ListDealers\022\034.recorder.ListDeal" +
+      "ersRequest\032\035.recorder.ListDealersRespons" +
+      "e\"\037\202\323\344\223\002\031\"\024/v1/provider/dealers:\001*\022X\n\tGe" +
+      "tDealer\022\024.recorder.GetRequest\032\020.recorder" +
+      ".Dealer\"#\202\323\344\223\002\035\022\033/v1/provider/dealers/{c" +
+      "ode}B\236\001\n\033com.wecasino.proto.recorderB\rPr" +
+      "oviderProtoP\001Z0github.com/wecasino/wecas" +
+      "ino-proto/pbgo/recorder\242\002\003RXX\252\002\010Recorder" +
+      "\312\002\010Recorder\342\002\024Recorder\\GPBMetadata\352\002\010Rec" +
+      "orderb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
