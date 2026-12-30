@@ -708,7 +708,9 @@ definitions:
        - 36: 輪盤
        - 40: 幸運輪
        - 41: 越南色碟
-    title: "GameType \n遊戲類型"
+    title: |-
+      GameType 
+      遊戲類型
   gamesWinType:
     type: integer
     format: int32
@@ -723,7 +725,9 @@ definitions:
        - 1: 輸
        - 2: 贏
        - 3: 和
-    title: "WinType \n遊戲輸贏類型"
+    title: |-
+      WinType 
+      遊戲輸贏類型
   protobufAny:
     type: object
     properties:

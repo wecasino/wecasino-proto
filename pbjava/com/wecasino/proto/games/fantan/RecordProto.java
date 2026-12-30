@@ -26,16 +26,15 @@ public final class RecordProto {
     java.lang.String[] descriptorData = {
       "\n\031games/fantan/record.proto\022\014games.fanta" +
       "n*>\n\013GameSubtype\022\033\n\027FANTAN_TYPE_UNSPECIF" +
-      "IED\020\000\022\022\n\016FANTAN_CLASSIC\020\001*\220\001\n\004Step\022\024\n\020ST" +
+      "IED\020\000\022\022\n\016FANTAN_CLASSIC\020\001*\213\001\n\004Step\022\024\n\020ST" +
       "EP_UNSPECIFIED\020\000\022\017\n\013ROUND_START\020\001\022\022\n\016ROU" +
       "ND_FINISHED\020\002\022\r\n\tROUND_BET\020\004\022\017\n\013NO_MORE_" +
-      "BET\020\005\022\024\n\020GRAB_DICE_AMOUNT\020\010\022\027\n\023PITBOSS_M" +
-      "ODIFY_BOWL\020\020B\265\001\n\037com.wecasino.proto.game" +
-      "s.fantanB\013RecordProtoP\001Z4github.com/weca" +
-      "sino/wecasino-proto/pbgo/games/fantan\242\002\003" +
-      "GFX\252\002\014Games.Fantan\312\002\014Games\\Fantan\342\002\030Game" +
-      "s\\Fantan\\GPBMetadata\352\002\rGames::Fantanb\006pr" +
-      "oto3"
+      "BET\020\005\022\024\n\020GRAB_DICE_AMOUNT\020\010\022\022\n\016DEALER_CO" +
+      "NFIRM\020\nB\265\001\n\037com.wecasino.proto.games.fan" +
+      "tanB\013RecordProtoP\001Z4github.com/wecasino/" +
+      "wecasino-proto/pbgo/games/fantan\242\002\003GFX\252\002" +
+      "\014Games.Fantan\312\002\014Games\\Fantan\342\002\030Games\\Fan" +
+      "tan\\GPBMetadata\352\002\rGames::Fantanb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

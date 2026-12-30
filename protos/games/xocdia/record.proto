@@ -24,10 +24,14 @@ enum Step {
 
   // 開放下注
   ROUND_BET = 4;
+
   // 停止下注
   NO_MORE_BET = 5;
 
   // 擲色碟
-  THROW_DICE = 8;
+  THROW_DISC = 8;
+
+  // 結果確認
+  DEALER_CONFIRM = 10;
 
 }

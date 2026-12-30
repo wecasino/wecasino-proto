@@ -16,26 +16,24 @@ enum Step {
 
   // 未指定
   STEP_UNSPECIFIED = 0;
+
   // 本局開始
   ROUND_START = 1;
+
   // 本局完成
   ROUND_FINISHED = 2;
-  // 本局取消
-  ROUND_CANCELED = 3;
 
   // 開放下注
   ROUND_BET = 4;
+  
   // 停止下注
   NO_MORE_BET = 5;
 
   // 擲骰
   THROW_DICE = 8;
 
-  DEALER_CONFIRM = 23;
-
-  // PITBOSS 修改骰點
-  PITBOSS_MODIFY_BOWL = 16;
-
+  // 結果確認
+  DEALER_CONFIRM = 10;
 }
 
 enum ResourceType {

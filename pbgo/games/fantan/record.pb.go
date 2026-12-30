@@ -85,8 +85,8 @@ const (
 	Step_NO_MORE_BET Step = 5
 	// 抓籽
 	Step_GRAB_DICE_AMOUNT Step = 8
-	// PITBOSS 修改骰點
-	Step_PITBOSS_MODIFY_BOWL Step = 16
+	// 結果確認
+	Step_DEALER_CONFIRM Step = 10
 )
 
 // Enum value maps for Step.
@@ -98,16 +98,16 @@ var (
 		4:  "ROUND_BET",
 		5:  "NO_MORE_BET",
 		8:  "GRAB_DICE_AMOUNT",
-		16: "PITBOSS_MODIFY_BOWL",
+		10: "DEALER_CONFIRM",
 	}
 	Step_value = map[string]int32{
-		"STEP_UNSPECIFIED":    0,
-		"ROUND_START":         1,
-		"ROUND_FINISHED":      2,
-		"ROUND_BET":           4,
-		"NO_MORE_BET":         5,
-		"GRAB_DICE_AMOUNT":    8,
-		"PITBOSS_MODIFY_BOWL": 16,
+		"STEP_UNSPECIFIED": 0,
+		"ROUND_START":      1,
+		"ROUND_FINISHED":   2,
+		"ROUND_BET":        4,
+		"NO_MORE_BET":      5,
+		"GRAB_DICE_AMOUNT": 8,
+		"DEALER_CONFIRM":   10,
 	}
 )
 
@@ -145,15 +145,16 @@ const file_games_fantan_record_proto_rawDesc = "" +
 	"\x19games/fantan/record.proto\x12\fgames.fantan*>\n" +
 	"\vGameSubtype\x12\x1b\n" +
 	"\x17FANTAN_TYPE_UNSPECIFIED\x10\x00\x12\x12\n" +
-	"\x0eFANTAN_CLASSIC\x10\x01*\x90\x01\n" +
+	"\x0eFANTAN_CLASSIC\x10\x01*\x8b\x01\n" +
 	"\x04Step\x12\x14\n" +
 	"\x10STEP_UNSPECIFIED\x10\x00\x12\x0f\n" +
 	"\vROUND_START\x10\x01\x12\x12\n" +
 	"\x0eROUND_FINISHED\x10\x02\x12\r\n" +
 	"\tROUND_BET\x10\x04\x12\x0f\n" +
 	"\vNO_MORE_BET\x10\x05\x12\x14\n" +
-	"\x10GRAB_DICE_AMOUNT\x10\b\x12\x17\n" +
-	"\x13PITBOSS_MODIFY_BOWL\x10\x10B\xb5\x01\n" +
+	"\x10GRAB_DICE_AMOUNT\x10\b\x12\x12\n" +
+	"\x0eDEALER_CONFIRM\x10\n" +
+	"B\xb5\x01\n" +
 	"\x1fcom.wecasino.proto.games.fantanB\vRecordProtoP\x01Z4github.com/wecasino/wecasino-proto/pbgo/games/fantan\xa2\x02\x03GFX\xaa\x02\fGames.Fantan\xca\x02\fGames\\Fantan\xe2\x02\x18Games\\Fantan\\GPBMetadata\xea\x02\rGames::Fantanb\x06proto3"
 
 var (

@@ -37,16 +37,16 @@ public final class GamesProto {
       "ALER\020A\022\013\n\007PITBOSS\020B\022\024\n\020PREVIOUS_PITBOSS\020" +
       "C\022\n\n\006PLAYER\020D\022\n\n\006BANKER\020E\022\010\n\004LEFT\020F\022\t\n\005R" +
       "IGHT\020G\022\013\n\007JACKPOT\020H\022\013\n\007CONTROL\020`\022\020\n\014INST" +
-      "RUCTIONS\020c*\215\001\n\014ResourceType\022\035\n\031RESOURCE_" +
+      "RUCTIONS\020c*\230\001\n\014ResourceType\022\035\n\031RESOURCE_" +
       "TYPE_UNSPECIFIED\020\000\022\010\n\004SHOE\020@\022\010\n\004HAND\020A\022\t" +
       "\n\005FIELD\020B\022\016\n\nFIRST_CARD\020C\022\014\n\010SHOE_CUT\020D\022" +
-      "\013\n\007DISCARD\020E\022\024\n\020JACKPOT_RESOURCE\020F*?\n\007Wi" +
-      "nType\022\030\n\024WIN_TYPE_UNSPECIFIED\020\000\022\010\n\004LOSE\020" +
-      "\001\022\007\n\003WIN\020\002\022\007\n\003TIE\020\003B\211\001\n\030com.wecasino.pro" +
-      "to.gamesB\nGamesProtoP\001Z-github.com/wecas" +
-      "ino/wecasino-proto/pbgo/games\242\002\003GXX\252\002\005Ga" +
-      "mes\312\002\005Games\342\002\021Games\\GPBMetadata\352\002\005Gamesb" +
-      "\006proto3"
+      "\013\n\007DISCARD\020E\022\024\n\020JACKPOT_RESOURCE\020F\022\t\n\005PA" +
+      "RED\020G*?\n\007WinType\022\030\n\024WIN_TYPE_UNSPECIFIED" +
+      "\020\000\022\010\n\004LOSE\020\001\022\007\n\003WIN\020\002\022\007\n\003TIE\020\003B\211\001\n\030com.w" +
+      "ecasino.proto.gamesB\nGamesProtoP\001Z-githu" +
+      "b.com/wecasino/wecasino-proto/pbgo/games" +
+      "\242\002\003GXX\252\002\005Games\312\002\005Games\342\002\021Games\\GPBMetada" +
+      "ta\352\002\005Gamesb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

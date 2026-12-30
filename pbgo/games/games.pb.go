@@ -409,8 +409,8 @@ const file_games_games_proto_rawDesc = "" +
 	"\x14WIN_TYPE_UNSPECIFIED\x10\x00\x12\b\n" +
 	"\x04LOSE\x10\x01\x12\a\n" +
 	"\x03WIN\x10\x02\x12\a\n" +
-	"\x03TIE\x10\x03Bz\n" +
-	"\tcom.gamesB\n" +
+	"\x03TIE\x10\x03B\x89\x01\n" +
+	"\x18com.wecasino.proto.gamesB\n" +
 	"GamesProtoP\x01Z-github.com/wecasino/wecasino-proto/pbgo/games\xa2\x02\x03GXX\xaa\x02\x05Games\xca\x02\x05Games\xe2\x02\x11Games\\GPBMetadata\xea\x02\x05Gamesb\x06proto3"
 
 var (

@@ -30,4 +30,7 @@ enum Step {
   // 轉盤
   SPIN_WHEEL = 8;
 
+  // 結果確認
+  DEALER_CONFIRM = 10;
+
 }

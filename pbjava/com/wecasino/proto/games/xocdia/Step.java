@@ -66,9 +66,17 @@ public enum Step
    * 擲色碟
    * </pre>
    *
-   * <code>THROW_DICE = 8;</code>
+   * <code>THROW_DISC = 8;</code>
    */
-  THROW_DICE(8),
+  THROW_DISC(8),
+  /**
+   * <pre>
+   * 結果確認
+   * </pre>
+   *
+   * <code>DEALER_CONFIRM = 10;</code>
+   */
+  DEALER_CONFIRM(10),
   UNRECOGNIZED(-1),
   ;
 
@@ -125,9 +133,17 @@ public enum Step
    * 擲色碟
    * </pre>
    *
-   * <code>THROW_DICE = 8;</code>
+   * <code>THROW_DISC = 8;</code>
    */
-  public static final int THROW_DICE_VALUE = 8;
+  public static final int THROW_DISC_VALUE = 8;
+  /**
+   * <pre>
+   * 結果確認
+   * </pre>
+   *
+   * <code>DEALER_CONFIRM = 10;</code>
+   */
+  public static final int DEALER_CONFIRM_VALUE = 10;
 
 
   public final int getNumber() {
@@ -160,7 +176,8 @@ public enum Step
       case 3: return ROUND_CANCELED;
       case 4: return ROUND_BET;
       case 5: return NO_MORE_BET;
-      case 8: return THROW_DICE;
+      case 8: return THROW_DISC;
+      case 10: return DEALER_CONFIRM;
       default: return null;
     }
   }

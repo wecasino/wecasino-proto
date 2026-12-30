@@ -63,12 +63,12 @@ public enum Step
   GRAB_DICE_AMOUNT(8),
   /**
    * <pre>
-   * PITBOSS 修改骰點
+   * 結果確認
    * </pre>
    *
-   * <code>PITBOSS_MODIFY_BOWL = 16;</code>
+   * <code>DEALER_CONFIRM = 10;</code>
    */
-  PITBOSS_MODIFY_BOWL(16),
+  DEALER_CONFIRM(10),
   UNRECOGNIZED(-1),
   ;
 
@@ -122,12 +122,12 @@ public enum Step
   public static final int GRAB_DICE_AMOUNT_VALUE = 8;
   /**
    * <pre>
-   * PITBOSS 修改骰點
+   * 結果確認
    * </pre>
    *
-   * <code>PITBOSS_MODIFY_BOWL = 16;</code>
+   * <code>DEALER_CONFIRM = 10;</code>
    */
-  public static final int PITBOSS_MODIFY_BOWL_VALUE = 16;
+  public static final int DEALER_CONFIRM_VALUE = 10;
 
 
   public final int getNumber() {
@@ -160,7 +160,7 @@ public enum Step
       case 4: return ROUND_BET;
       case 5: return NO_MORE_BET;
       case 8: return GRAB_DICE_AMOUNT;
-      case 16: return PITBOSS_MODIFY_BOWL;
+      case 10: return DEALER_CONFIRM;
       default: return null;
     }
   }

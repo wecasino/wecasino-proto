@@ -61,6 +61,14 @@ public enum Step
    * <code>SPIN_WHEEL = 8;</code>
    */
   SPIN_WHEEL(8),
+  /**
+   * <pre>
+   * 結果確認
+   * </pre>
+   *
+   * <code>DEALER_CONFIRM = 10;</code>
+   */
+  DEALER_CONFIRM(10),
   UNRECOGNIZED(-1),
   ;
 
@@ -112,6 +120,14 @@ public enum Step
    * <code>SPIN_WHEEL = 8;</code>
    */
   public static final int SPIN_WHEEL_VALUE = 8;
+  /**
+   * <pre>
+   * 結果確認
+   * </pre>
+   *
+   * <code>DEALER_CONFIRM = 10;</code>
+   */
+  public static final int DEALER_CONFIRM_VALUE = 10;
 
 
   public final int getNumber() {
@@ -144,6 +160,7 @@ public enum Step
       case 4: return ROUND_BET;
       case 5: return NO_MORE_BET;
       case 8: return SPIN_WHEEL;
+      case 10: return DEALER_CONFIRM;
       default: return null;
     }
   }

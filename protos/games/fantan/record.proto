@@ -31,7 +31,7 @@ enum Step {
   // 抓籽
   GRAB_DICE_AMOUNT = 8;
 
-  // PITBOSS 修改骰點
-  PITBOSS_MODIFY_BOWL = 16;
+  // 結果確認
+  DEALER_CONFIRM = 10;
 
 }

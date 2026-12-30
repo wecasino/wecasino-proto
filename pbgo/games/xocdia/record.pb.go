@@ -86,19 +86,22 @@ const (
 	// 停止下注
 	Step_NO_MORE_BET Step = 5
 	// 擲色碟
-	Step_THROW_DICE Step = 8
+	Step_THROW_DISC Step = 8
+	// 結果確認
+	Step_DEALER_CONFIRM Step = 10
 )
 
 // Enum value maps for Step.
 var (
 	Step_name = map[int32]string{
-		0: "STEP_UNSPECIFIED",
-		1: "ROUND_START",
-		2: "ROUND_FINISHED",
-		3: "ROUND_CANCELED",
-		4: "ROUND_BET",
-		5: "NO_MORE_BET",
-		8: "THROW_DICE",
+		0:  "STEP_UNSPECIFIED",
+		1:  "ROUND_START",
+		2:  "ROUND_FINISHED",
+		3:  "ROUND_CANCELED",
+		4:  "ROUND_BET",
+		5:  "NO_MORE_BET",
+		8:  "THROW_DISC",
+		10: "DEALER_CONFIRM",
 	}
 	Step_value = map[string]int32{
 		"STEP_UNSPECIFIED": 0,
@@ -107,7 +110,8 @@ var (
 		"ROUND_CANCELED":   3,
 		"ROUND_BET":        4,
 		"NO_MORE_BET":      5,
-		"THROW_DICE":       8,
+		"THROW_DISC":       8,
+		"DEALER_CONFIRM":   10,
 	}
 )
 
@@ -145,7 +149,7 @@ const file_games_xocdia_record_proto_rawDesc = "" +
 	"\x19games/xocdia/record.proto\x12\fgames.xocdia*>\n" +
 	"\vGameSubtype\x12\x1b\n" +
 	"\x17XOCDIA_TYPE_UNSPECIFIED\x10\x00\x12\x12\n" +
-	"\x0eXOCDIA_CLASSIC\x10\x01*\x85\x01\n" +
+	"\x0eXOCDIA_CLASSIC\x10\x01*\x99\x01\n" +
 	"\x04Step\x12\x14\n" +
 	"\x10STEP_UNSPECIFIED\x10\x00\x12\x0f\n" +
 	"\vROUND_START\x10\x01\x12\x12\n" +
@@ -154,7 +158,9 @@ const file_games_xocdia_record_proto_rawDesc = "" +
 	"\tROUND_BET\x10\x04\x12\x0f\n" +
 	"\vNO_MORE_BET\x10\x05\x12\x0e\n" +
 	"\n" +
-	"THROW_DICE\x10\bB\xb5\x01\n" +
+	"THROW_DISC\x10\b\x12\x12\n" +
+	"\x0eDEALER_CONFIRM\x10\n" +
+	"B\xb5\x01\n" +
 	"\x1fcom.wecasino.proto.games.xocdiaB\vRecordProtoP\x01Z4github.com/wecasino/wecasino-proto/pbgo/games/xocdia\xa2\x02\x03GXX\xaa\x02\fGames.Xocdia\xca\x02\fGames\\Xocdia\xe2\x02\x18Games\\Xocdia\\GPBMetadata\xea\x02\rGames::Xocdiab\x06proto3"
 
 var (

@@ -35,4 +35,7 @@ enum Step {
   // 擲骰
   THROW_DICE = 8;
 
+  // 荷官確認
+  DEALER_CONFIRM = 10;
+
 }

@@ -31,19 +31,19 @@ public final class RecordProto {
       "\021BACCARAT_FOREVER9\020\005\022\024\n\020BACCARAT_FORTUNE" +
       "\020\014\022\021\n\rBACCARAT_TREE\020\r*D\n\014ResourceType\022\035\n" +
       "\031RESOURCE_TYPE_UNSPECIFIED\020\000\022\n\n\006NORMAL\020\001" +
-      "\022\t\n\005EXTRA\020\002*\331\001\n\004Step\022\024\n\020STEP_UNSPECIFIED" +
+      "\022\t\n\005EXTRA\020\002*\351\001\n\004Step\022\024\n\020STEP_UNSPECIFIED" +
       "\020\000\022\017\n\013ROUND_START\020\001\022\022\n\016ROUND_FINISHED\020\002\022" +
-      "\023\n\017SHOW_FIRST_CARD\020\003\022\r\n\tROUND_BET\020\010\022\017\n\013N" +
-      "O_MORE_BET\020\t\022\017\n\013SHOW_NORMAL\020\013\022\016\n\nDEAL_CA" +
-      "RDS\020#\022\025\n\021DEAL_PLAYER_EXTRA\020\020\022\025\n\021DEAL_BAN" +
-      "KER_EXTRA\020\024\022\022\n\016DEALER_CONFIRM\020\027*8\n\010GameS" +
-      "eat\022\024\n\020SEAT_UNSPECIFIED\020\000\022\n\n\006PLAYER\020\002\022\n\n" +
-      "\006BANKER\020\003B\301\001\n!com.wecasino.proto.games.b" +
-      "accaratB\013RecordProtoP\001Z6github.com/wecas" +
-      "ino/wecasino-proto/pbgo/games/baccarat\242\002" +
-      "\003GBX\252\002\016Games.Baccarat\312\002\016Games\\Baccarat\342\002" +
-      "\032Games\\Baccarat\\GPBMetadata\352\002\017Games::Bac" +
-      "caratb\006proto3"
+      "\023\n\017SHOW_FIRST_CARD\020\003\022\016\n\nPARE_CARDS\020\004\022\r\n\t" +
+      "ROUND_BET\020\010\022\017\n\013NO_MORE_BET\020\t\022\017\n\013SHOW_NOR" +
+      "MAL\020\013\022\016\n\nDEAL_CARDS\020#\022\025\n\021DEAL_PLAYER_EXT" +
+      "RA\020\020\022\025\n\021DEAL_BANKER_EXTRA\020\024\022\022\n\016DEALER_CO" +
+      "NFIRM\020\027*8\n\010GameSeat\022\024\n\020SEAT_UNSPECIFIED\020" +
+      "\000\022\n\n\006PLAYER\020\002\022\n\n\006BANKER\020\003B\301\001\n!com.wecasi" +
+      "no.proto.games.baccaratB\013RecordProtoP\001Z6" +
+      "github.com/wecasino/wecasino-proto/pbgo/" +
+      "games/baccarat\242\002\003GBX\252\002\016Games.Baccarat\312\002\016" +
+      "Games\\Baccarat\342\002\032Games\\Baccarat\\GPBMetad" +
+      "ata\352\002\017Games::Baccaratb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

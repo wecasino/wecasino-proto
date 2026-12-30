@@ -85,17 +85,20 @@ const (
 	Step_NO_MORE_BET Step = 5
 	// 轉盤
 	Step_SPIN_WHEEL Step = 8
+	// 結果確認
+	Step_DEALER_CONFIRM Step = 10
 )
 
 // Enum value maps for Step.
 var (
 	Step_name = map[int32]string{
-		0: "STEP_UNSPECIFIED",
-		1: "ROUND_START",
-		2: "ROUND_FINISHED",
-		4: "ROUND_BET",
-		5: "NO_MORE_BET",
-		8: "SPIN_WHEEL",
+		0:  "STEP_UNSPECIFIED",
+		1:  "ROUND_START",
+		2:  "ROUND_FINISHED",
+		4:  "ROUND_BET",
+		5:  "NO_MORE_BET",
+		8:  "SPIN_WHEEL",
+		10: "DEALER_CONFIRM",
 	}
 	Step_value = map[string]int32{
 		"STEP_UNSPECIFIED": 0,
@@ -104,6 +107,7 @@ var (
 		"ROUND_BET":        4,
 		"NO_MORE_BET":      5,
 		"SPIN_WHEEL":       8,
+		"DEALER_CONFIRM":   10,
 	}
 )
 
@@ -141,7 +145,7 @@ const file_games_luckywheel_record_proto_rawDesc = "" +
 	"\x1dgames/luckywheel/record.proto\x12\x10games.luckywheel*F\n" +
 	"\vGameSubtype\x12\x1f\n" +
 	"\x1bLUCKYWHEEL_TYPE_UNSPECIFIED\x10\x00\x12\x16\n" +
-	"\x12LUCKYWHEEL_CLASSIC\x10\x01*q\n" +
+	"\x12LUCKYWHEEL_CLASSIC\x10\x01*\x85\x01\n" +
 	"\x04Step\x12\x14\n" +
 	"\x10STEP_UNSPECIFIED\x10\x00\x12\x0f\n" +
 	"\vROUND_START\x10\x01\x12\x12\n" +
@@ -149,7 +153,9 @@ const file_games_luckywheel_record_proto_rawDesc = "" +
 	"\tROUND_BET\x10\x04\x12\x0f\n" +
 	"\vNO_MORE_BET\x10\x05\x12\x0e\n" +
 	"\n" +
-	"SPIN_WHEEL\x10\bB\xcd\x01\n" +
+	"SPIN_WHEEL\x10\b\x12\x12\n" +
+	"\x0eDEALER_CONFIRM\x10\n" +
+	"B\xcd\x01\n" +
 	"#com.wecasino.proto.games.luckywheelB\vRecordProtoP\x01Z8github.com/wecasino/wecasino-proto/pbgo/games/luckywheel\xa2\x02\x03GLX\xaa\x02\x10Games.Luckywheel\xca\x02\x10Games\\Luckywheel\xe2\x02\x1cGames\\Luckywheel\\GPBMetadata\xea\x02\x11Games::Luckywheelb\x06proto3"
 
 var (

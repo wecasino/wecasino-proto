@@ -83,7 +83,7 @@ const (
 	Step_SHOW_FIRST_CARD Step = 3
 	// 捨牌1
 	Step_DEAL_DISCARD_1 Step = 4
-	// 削牌。靴內第一局可重複進入，每次只帶一筆變動：掃進一張，或 Pitboss 一次移除多張。
+	// 削牌。靴內第一局可重複進入，每次只帶一筆變動：掃進一張，或 Pitboss 改首牌並清掉削牌、只移除全部削牌，或移除首牌並清掉削牌。
 	Step_PARE_CARDS Step = 5
 	// 派發牌
 	Step_DEAL_CARDS Step = 25

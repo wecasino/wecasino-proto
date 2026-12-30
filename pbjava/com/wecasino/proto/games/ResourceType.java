@@ -73,6 +73,14 @@ public enum ResourceType
    * <code>JACKPOT_RESOURCE = 70;</code>
    */
   JACKPOT_RESOURCE(70),
+  /**
+   * <pre>
+   * 削牌。走地第一局依首張點數削掉的牌，與棄牌分開。
+   * </pre>
+   *
+   * <code>PARED = 71;</code>
+   */
+  PARED(71),
   UNRECOGNIZED(-1),
   ;
 
@@ -140,6 +148,14 @@ public enum ResourceType
    * <code>JACKPOT_RESOURCE = 70;</code>
    */
   public static final int JACKPOT_RESOURCE_VALUE = 70;
+  /**
+   * <pre>
+   * 削牌。走地第一局依首張點數削掉的牌，與棄牌分開。
+   * </pre>
+   *
+   * <code>PARED = 71;</code>
+   */
+  public static final int PARED_VALUE = 71;
 
 
   public final int getNumber() {
@@ -174,6 +190,7 @@ public enum ResourceType
       case 68: return SHOE_CUT;
       case 69: return DISCARD;
       case 70: return JACKPOT_RESOURCE;
+      case 71: return PARED;
       default: return null;
     }
   }

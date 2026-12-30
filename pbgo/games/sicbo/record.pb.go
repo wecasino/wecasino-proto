@@ -89,17 +89,20 @@ const (
 	Step_NO_MORE_BET Step = 5
 	// 擲骰
 	Step_THROW_DICE Step = 8
+	// 荷官確認
+	Step_DEALER_CONFIRM Step = 10
 )
 
 // Enum value maps for Step.
 var (
 	Step_name = map[int32]string{
-		0: "STEP_UNSPECIFIED",
-		1: "ROUND_START",
-		2: "ROUND_FINISHED",
-		4: "ROUND_BET",
-		5: "NO_MORE_BET",
-		8: "THROW_DICE",
+		0:  "STEP_UNSPECIFIED",
+		1:  "ROUND_START",
+		2:  "ROUND_FINISHED",
+		4:  "ROUND_BET",
+		5:  "NO_MORE_BET",
+		8:  "THROW_DICE",
+		10: "DEALER_CONFIRM",
 	}
 	Step_value = map[string]int32{
 		"STEP_UNSPECIFIED": 0,
@@ -108,6 +111,7 @@ var (
 		"ROUND_BET":        4,
 		"NO_MORE_BET":      5,
 		"THROW_DICE":       8,
+		"DEALER_CONFIRM":   10,
 	}
 )
 
@@ -146,7 +150,7 @@ const file_games_sicbo_record_proto_rawDesc = "" +
 	"\vGameSubtype\x12\x1a\n" +
 	"\x16SICBO_TYPE_UNSPECIFIED\x10\x00\x12\x11\n" +
 	"\rSICBO_CLASSIC\x10\x01\x12\x11\n" +
-	"\rSICBO_FORTUNE\x10\x02*q\n" +
+	"\rSICBO_FORTUNE\x10\x02*\x85\x01\n" +
 	"\x04Step\x12\x14\n" +
 	"\x10STEP_UNSPECIFIED\x10\x00\x12\x0f\n" +
 	"\vROUND_START\x10\x01\x12\x12\n" +
@@ -154,7 +158,9 @@ const file_games_sicbo_record_proto_rawDesc = "" +
 	"\tROUND_BET\x10\x04\x12\x0f\n" +
 	"\vNO_MORE_BET\x10\x05\x12\x0e\n" +
 	"\n" +
-	"THROW_DICE\x10\bB\xaf\x01\n" +
+	"THROW_DICE\x10\b\x12\x12\n" +
+	"\x0eDEALER_CONFIRM\x10\n" +
+	"B\xaf\x01\n" +
 	"\x1ecom.wecasino.proto.games.sicboB\vRecordProtoP\x01Z3github.com/wecasino/wecasino-proto/pbgo/games/sicbo\xa2\x02\x03GSX\xaa\x02\vGames.Sicbo\xca\x02\vGames\\Sicbo\xe2\x02\x17Games\\Sicbo\\GPBMetadata\xea\x02\fGames::Sicbob\x06proto3"
 
 var (

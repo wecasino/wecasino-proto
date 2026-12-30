@@ -55,6 +55,14 @@ public enum Step
   DEAL_DISCARD_1(4),
   /**
    * <pre>
+   * 削牌。靴內第一局可重複進入，每次只帶一筆變動：掃進一張，或 Pitboss 改首牌並清掉削牌、只移除全部削牌，或移除首牌並清掉削牌。
+   * </pre>
+   *
+   * <code>PARE_CARDS = 5;</code>
+   */
+  PARE_CARDS(5),
+  /**
+   * <pre>
    * 派發牌
    * </pre>
    *
@@ -166,6 +174,14 @@ public enum Step
   public static final int DEAL_DISCARD_1_VALUE = 4;
   /**
    * <pre>
+   * 削牌。靴內第一局可重複進入，每次只帶一筆變動：掃進一張，或 Pitboss 改首牌並清掉削牌、只移除全部削牌，或移除首牌並清掉削牌。
+   * </pre>
+   *
+   * <code>PARE_CARDS = 5;</code>
+   */
+  public static final int PARE_CARDS_VALUE = 5;
+  /**
+   * <pre>
    * 派發牌
    * </pre>
    *
@@ -263,6 +279,7 @@ public enum Step
       case 2: return ROUND_FINISHED;
       case 3: return SHOW_FIRST_CARD;
       case 4: return DEAL_DISCARD_1;
+      case 5: return PARE_CARDS;
       case 25: return DEAL_CARDS;
       case 8: return DEAL_LEFT;
       case 9: return DEAL_RIGHT;
