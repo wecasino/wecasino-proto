@@ -220,6 +220,11 @@ paths:
           in: query
           required: false
           type: string
+        - name: tableCode
+          description: 桌代碼
+          in: query
+          required: false
+          type: string
         - name: searchAfter
           description: pagination next page
           in: query
@@ -329,6 +334,11 @@ paths:
           type: string
         - name: gameCode
           description: 遊戲代碼
+          in: query
+          required: false
+          type: string
+        - name: tableCode
+          description: 桌代碼
           in: query
           required: false
           type: string
@@ -501,6 +511,11 @@ paths:
           type: string
         - name: gameCode
           description: 遊戲代碼
+          in: query
+          required: false
+          type: string
+        - name: tableCode
+          description: 桌代碼
           in: query
           required: false
           type: string

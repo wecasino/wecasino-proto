@@ -87,6 +87,9 @@ message ListRecordsRequest {
   // 遊戲代碼
   optional string game_code = 6;
 
+  // 桌代碼
+  optional string table_code = 7;
+
   // pagination next page
   optional string search_after = 8;
   

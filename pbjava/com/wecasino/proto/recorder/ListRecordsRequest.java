@@ -20,6 +20,7 @@ private static final long serialVersionUID = 0L;
     gameType_ = 0;
     supplier_ = "";
     gameCode_ = "";
+    tableCode_ = "";
     searchAfter_ = "";
     searchBefore_ = "";
     roundStatusType_ = 0;
@@ -304,6 +305,65 @@ private static final long serialVersionUID = 0L;
     }
   }
 
+  public static final int TABLE_CODE_FIELD_NUMBER = 7;
+  @SuppressWarnings("serial")
+  private volatile java.lang.Object tableCode_ = "";
+  /**
+   * <pre>
+   * 桌代碼
+   * </pre>
+   *
+   * <code>optional string table_code = 7 [json_name = "tableCode"];</code>
+   * @return Whether the tableCode field is set.
+   */
+  @java.lang.Override
+  public boolean hasTableCode() {
+    return ((bitField0_ & 0x00000040) != 0);
+  }
+  /**
+   * <pre>
+   * 桌代碼
+   * </pre>
+   *
+   * <code>optional string table_code = 7 [json_name = "tableCode"];</code>
+   * @return The tableCode.
+   */
+  @java.lang.Override
+  public java.lang.String getTableCode() {
+    java.lang.Object ref = tableCode_;
+    if (ref instanceof java.lang.String) {
+      return (java.lang.String) ref;
+    } else {
+      com.google.protobuf.ByteString bs = 
+          (com.google.protobuf.ByteString) ref;
+      java.lang.String s = bs.toStringUtf8();
+      tableCode_ = s;
+      return s;
+    }
+  }
+  /**
+   * <pre>
+   * 桌代碼
+   * </pre>
+   *
+   * <code>optional string table_code = 7 [json_name = "tableCode"];</code>
+   * @return The bytes for tableCode.
+   */
+  @java.lang.Override
+  public com.google.protobuf.ByteString
+      getTableCodeBytes() {
+    java.lang.Object ref = tableCode_;
+    if (ref instanceof java.lang.String) {
+      com.google.protobuf.ByteString b = 
+          com.google.protobuf.ByteString.copyFromUtf8(
+              (java.lang.String) ref);
+      tableCode_ = b;
+      return b;
+    } else {
+      return (com.google.protobuf.ByteString) ref;
+    }
+  }
+
   public static final int SEARCH_AFTER_FIELD_NUMBER = 8;
   @SuppressWarnings("serial")
   private volatile java.lang.Object searchAfter_ = "";
@@ -317,7 +377,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public boolean hasSearchAfter() {
-    return ((bitField0_ & 0x00000040) != 0);
+    return ((bitField0_ & 0x00000080) != 0);
   }
   /**
    * <pre>
@@ -376,7 +436,7 @@ private static final long serialVersionUID = 0L;
    */
   @java.lang.Override
   public boolean hasSearchBefore() {
-    return ((bitField0_ & 0x00000080) != 0);
+    return ((bitField0_ & 0x00000100) != 0);
   }
   /**
    * <pre>
@@ -503,9 +563,12 @@ private static final long serialVersionUID = 0L;
       com.google.protobuf.GeneratedMessageV3.writeString(output, 6, gameCode_);
     }
     if (((bitField0_ & 0x00000040) != 0)) {
-      com.google.protobuf.GeneratedMessageV3.writeString(output, 8, searchAfter_);
+      com.google.protobuf.GeneratedMessageV3.writeString(output, 7, tableCode_);
     }
     if (((bitField0_ & 0x00000080) != 0)) {
+      com.google.protobuf.GeneratedMessageV3.writeString(output, 8, searchAfter_);
+    }
+    if (((bitField0_ & 0x00000100) != 0)) {
       com.google.protobuf.GeneratedMessageV3.writeString(output, 9, searchBefore_);
     }
     if (page_ != 0L) {
@@ -549,9 +612,12 @@ private static final long serialVersionUID = 0L;
       size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, gameCode_);
     }
     if (((bitField0_ & 0x00000040) != 0)) {
-      size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, searchAfter_);
+      size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, tableCode_);
     }
     if (((bitField0_ & 0x00000080) != 0)) {
+      size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, searchAfter_);
+    }
+    if (((bitField0_ & 0x00000100) != 0)) {
       size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, searchBefore_);
     }
     if (page_ != 0L) {
@@ -610,6 +676,11 @@ private static final long serialVersionUID = 0L;
       if (!getGameCode()
           .equals(other.getGameCode())) return false;
     }
+    if (hasTableCode() != other.hasTableCode()) return false;
+    if (hasTableCode()) {
+      if (!getTableCode()
+          .equals(other.getTableCode())) return false;
+    }
     if (hasSearchAfter() != other.hasSearchAfter()) return false;
     if (hasSearchAfter()) {
       if (!getSearchAfter()
@@ -659,6 +730,10 @@ private static final long serialVersionUID = 0L;
     if (hasGameCode()) {
       hash = (37 * hash) + GAME_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getGameCode().hashCode();
+    }
+    if (hasTableCode()) {
+      hash = (37 * hash) + TABLE_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getTableCode().hashCode();
     }
     if (hasSearchAfter()) {
       hash = (37 * hash) + SEARCH_AFTER_FIELD_NUMBER;
@@ -828,6 +903,7 @@ private static final long serialVersionUID = 0L;
       gameSubtype_ = 0;
       supplier_ = "";
       gameCode_ = "";
+      tableCode_ = "";
       searchAfter_ = "";
       searchBefore_ = "";
       page_ = 0L;
@@ -896,20 +972,24 @@ private static final long serialVersionUID = 0L;
         to_bitField0_ |= 0x00000020;
       }
       if (((from_bitField0_ & 0x00000040) != 0)) {
-        result.searchAfter_ = searchAfter_;
+        result.tableCode_ = tableCode_;
         to_bitField0_ |= 0x00000040;
       }
       if (((from_bitField0_ & 0x00000080) != 0)) {
-        result.searchBefore_ = searchBefore_;
+        result.searchAfter_ = searchAfter_;
         to_bitField0_ |= 0x00000080;
       }
       if (((from_bitField0_ & 0x00000100) != 0)) {
-        result.page_ = page_;
+        result.searchBefore_ = searchBefore_;
+        to_bitField0_ |= 0x00000100;
       }
       if (((from_bitField0_ & 0x00000200) != 0)) {
-        result.pageSize_ = pageSize_;
+        result.page_ = page_;
       }
       if (((from_bitField0_ & 0x00000400) != 0)) {
+        result.pageSize_ = pageSize_;
+      }
+      if (((from_bitField0_ & 0x00000800) != 0)) {
         result.roundStatusType_ = roundStatusType_;
       }
       result.bitField0_ |= to_bitField0_;
@@ -981,14 +1061,19 @@ private static final long serialVersionUID = 0L;
         bitField0_ |= 0x00000020;
         onChanged();
       }
+      if (other.hasTableCode()) {
+        tableCode_ = other.tableCode_;
+        bitField0_ |= 0x00000040;
+        onChanged();
+      }
       if (other.hasSearchAfter()) {
         searchAfter_ = other.searchAfter_;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000080;
         onChanged();
       }
       if (other.hasSearchBefore()) {
         searchBefore_ = other.searchBefore_;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000100;
         onChanged();
       }
       if (other.getPage() != 0L) {
@@ -1060,29 +1145,34 @@ private static final long serialVersionUID = 0L;
               bitField0_ |= 0x00000020;
               break;
             } // case 50
+            case 58: {
+              tableCode_ = input.readStringRequireUtf8();
+              bitField0_ |= 0x00000040;
+              break;
+            } // case 58
             case 66: {
               searchAfter_ = input.readStringRequireUtf8();
-              bitField0_ |= 0x00000040;
+              bitField0_ |= 0x00000080;
               break;
             } // case 66
             case 74: {
               searchBefore_ = input.readStringRequireUtf8();
-              bitField0_ |= 0x00000080;
+              bitField0_ |= 0x00000100;
               break;
             } // case 74
             case 80: {
               page_ = input.readInt64();
-              bitField0_ |= 0x00000100;
+              bitField0_ |= 0x00000200;
               break;
             } // case 80
             case 88: {
               pageSize_ = input.readInt64();
-              bitField0_ |= 0x00000200;
+              bitField0_ |= 0x00000400;
               break;
             } // case 88
             case 96: {
               roundStatusType_ = input.readEnum();
-              bitField0_ |= 0x00000400;
+              bitField0_ |= 0x00000800;
               break;
             } // case 96
             default: {
@@ -1762,6 +1852,109 @@ private static final long serialVersionUID = 0L;
       return this;
     }
 
+    private java.lang.Object tableCode_ = "";
+    /**
+     * <pre>
+     * 桌代碼
+     * </pre>
+     *
+     * <code>optional string table_code = 7 [json_name = "tableCode"];</code>
+     * @return Whether the tableCode field is set.
+     */
+    public boolean hasTableCode() {
+      return ((bitField0_ & 0x00000040) != 0);
+    }
+    /**
+     * <pre>
+     * 桌代碼
+     * </pre>
+     *
+     * <code>optional string table_code = 7 [json_name = "tableCode"];</code>
+     * @return The tableCode.
+     */
+    public java.lang.String getTableCode() {
+      java.lang.Object ref = tableCode_;
+      if (!(ref instanceof java.lang.String)) {
+        com.google.protobuf.ByteString bs =
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        tableCode_ = s;
+        return s;
+      } else {
+        return (java.lang.String) ref;
+      }
+    }
+    /**
+     * <pre>
+     * 桌代碼
+     * </pre>
+     *
+     * <code>optional string table_code = 7 [json_name = "tableCode"];</code>
+     * @return The bytes for tableCode.
+     */
+    public com.google.protobuf.ByteString
+        getTableCodeBytes() {
+      java.lang.Object ref = tableCode_;
+      if (ref instanceof String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        tableCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+    /**
+     * <pre>
+     * 桌代碼
+     * </pre>
+     *
+     * <code>optional string table_code = 7 [json_name = "tableCode"];</code>
+     * @param value The tableCode to set.
+     * @return This builder for chaining.
+     */
+    public Builder setTableCode(
+        java.lang.String value) {
+      if (value == null) { throw new NullPointerException(); }
+      tableCode_ = value;
+      bitField0_ |= 0x00000040;
+      onChanged();
+      return this;
+    }
+    /**
+     * <pre>
+     * 桌代碼
+     * </pre>
+     *
+     * <code>optional string table_code = 7 [json_name = "tableCode"];</code>
+     * @return This builder for chaining.
+     */
+    public Builder clearTableCode() {
+      tableCode_ = getDefaultInstance().getTableCode();
+      bitField0_ = (bitField0_ & ~0x00000040);
+      onChanged();
+      return this;
+    }
+    /**
+     * <pre>
+     * 桌代碼
+     * </pre>
+     *
+     * <code>optional string table_code = 7 [json_name = "tableCode"];</code>
+     * @param value The bytes for tableCode to set.
+     * @return This builder for chaining.
+     */
+    public Builder setTableCodeBytes(
+        com.google.protobuf.ByteString value) {
+      if (value == null) { throw new NullPointerException(); }
+      checkByteStringIsUtf8(value);
+      tableCode_ = value;
+      bitField0_ |= 0x00000040;
+      onChanged();
+      return this;
+    }
+
     private java.lang.Object searchAfter_ = "";
     /**
      * <pre>
@@ -1772,7 +1965,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the searchAfter field is set.
      */
     public boolean hasSearchAfter() {
-      return ((bitField0_ & 0x00000040) != 0);
+      return ((bitField0_ & 0x00000080) != 0);
     }
     /**
      * <pre>
@@ -1828,7 +2021,7 @@ private static final long serialVersionUID = 0L;
         java.lang.String value) {
       if (value == null) { throw new NullPointerException(); }
       searchAfter_ = value;
-      bitField0_ |= 0x00000040;
+      bitField0_ |= 0x00000080;
       onChanged();
       return this;
     }
@@ -1842,7 +2035,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder clearSearchAfter() {
       searchAfter_ = getDefaultInstance().getSearchAfter();
-      bitField0_ = (bitField0_ & ~0x00000040);
+      bitField0_ = (bitField0_ & ~0x00000080);
       onChanged();
       return this;
     }
@@ -1860,7 +2053,7 @@ private static final long serialVersionUID = 0L;
       if (value == null) { throw new NullPointerException(); }
       checkByteStringIsUtf8(value);
       searchAfter_ = value;
-      bitField0_ |= 0x00000040;
+      bitField0_ |= 0x00000080;
       onChanged();
       return this;
     }
@@ -1875,7 +2068,7 @@ private static final long serialVersionUID = 0L;
      * @return Whether the searchBefore field is set.
      */
     public boolean hasSearchBefore() {
-      return ((bitField0_ & 0x00000080) != 0);
+      return ((bitField0_ & 0x00000100) != 0);
     }
     /**
      * <pre>
@@ -1931,7 +2124,7 @@ private static final long serialVersionUID = 0L;
         java.lang.String value) {
       if (value == null) { throw new NullPointerException(); }
       searchBefore_ = value;
-      bitField0_ |= 0x00000080;
+      bitField0_ |= 0x00000100;
       onChanged();
       return this;
     }
@@ -1945,7 +2138,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder clearSearchBefore() {
       searchBefore_ = getDefaultInstance().getSearchBefore();
-      bitField0_ = (bitField0_ & ~0x00000080);
+      bitField0_ = (bitField0_ & ~0x00000100);
       onChanged();
       return this;
     }
@@ -1963,7 +2156,7 @@ private static final long serialVersionUID = 0L;
       if (value == null) { throw new NullPointerException(); }
       checkByteStringIsUtf8(value);
       searchBefore_ = value;
-      bitField0_ |= 0x00000080;
+      bitField0_ |= 0x00000100;
       onChanged();
       return this;
     }
@@ -1993,7 +2186,7 @@ private static final long serialVersionUID = 0L;
     public Builder setPage(long value) {
 
       page_ = value;
-      bitField0_ |= 0x00000100;
+      bitField0_ |= 0x00000200;
       onChanged();
       return this;
     }
@@ -2006,7 +2199,7 @@ private static final long serialVersionUID = 0L;
      * @return This builder for chaining.
      */
     public Builder clearPage() {
-      bitField0_ = (bitField0_ & ~0x00000100);
+      bitField0_ = (bitField0_ & ~0x00000200);
       page_ = 0L;
       onChanged();
       return this;
@@ -2037,7 +2230,7 @@ private static final long serialVersionUID = 0L;
     public Builder setPageSize(long value) {
 
       pageSize_ = value;
-      bitField0_ |= 0x00000200;
+      bitField0_ |= 0x00000400;
       onChanged();
       return this;
     }
@@ -2050,7 +2243,7 @@ private static final long serialVersionUID = 0L;
      * @return This builder for chaining.
      */
     public Builder clearPageSize() {
-      bitField0_ = (bitField0_ & ~0x00000200);
+      bitField0_ = (bitField0_ & ~0x00000400);
       pageSize_ = 0L;
       onChanged();
       return this;
@@ -2071,7 +2264,7 @@ private static final long serialVersionUID = 0L;
      */
     public Builder setRoundStatusTypeValue(int value) {
       roundStatusType_ = value;
-      bitField0_ |= 0x00000400;
+      bitField0_ |= 0x00000800;
       onChanged();
       return this;
     }
@@ -2093,7 +2286,7 @@ private static final long serialVersionUID = 0L;
       if (value == null) {
         throw new NullPointerException();
       }
-      bitField0_ |= 0x00000400;
+      bitField0_ |= 0x00000800;
       roundStatusType_ = value.getNumber();
       onChanged();
       return this;
@@ -2103,7 +2296,7 @@ private static final long serialVersionUID = 0L;
      * @return This builder for chaining.
      */
     public Builder clearRoundStatusType() {
-      bitField0_ = (bitField0_ & ~0x00000400);
+      bitField0_ = (bitField0_ & ~0x00000800);
       roundStatusType_ = 0;
       onChanged();
       return this;

@@ -230,230 +230,231 @@ public final class ProviderProto {
       "de\";\n\027GetCurrentRecordRequest\022 \n\tgame_co" +
       "de\030\001 \001(\tB\003\340A\002R\010gameCode\"S\n\027GetRoundPlayB" +
       "ackRequest\022\027\n\004code\030\001 \001(\tB\003\340A\002R\004code\022\037\n\010p" +
-      "latform\030\002 \001(\tB\003\340A\002R\010platform\"\277\004\n\022ListRec" +
+      "latform\030\002 \001(\tB\003\340A\002R\010platform\"\362\004\n\022ListRec" +
       "ordsRequest\0223\n\007ts_from\030\001 \001(\0132\032.google.pr" +
       "otobuf.TimestampR\006tsFrom\022/\n\005ts_to\030\002 \001(\0132" +
       "\032.google.protobuf.TimestampR\004tsTo\0221\n\tgam" +
       "e_type\030\003 \001(\0162\017.games.GameTypeH\000R\010gameTyp" +
       "e\210\001\001\022&\n\014game_subtype\030\004 \001(\005H\001R\013gameSubtyp" +
       "e\210\001\001\022\037\n\010supplier\030\005 \001(\tH\002R\010supplier\210\001\001\022 \n" +
-      "\tgame_code\030\006 \001(\tH\003R\010gameCode\210\001\001\022&\n\014searc" +
-      "h_after\030\010 \001(\tH\004R\013searchAfter\210\001\001\022(\n\rsearc" +
-      "h_before\030\t \001(\tH\005R\014searchBefore\210\001\001\022\022\n\004pag" +
-      "e\030\n \001(\003R\004page\022\033\n\tpage_size\030\013 \001(\003R\010pageSi" +
-      "ze\022E\n\021round_status_type\030\014 \001(\0162\031.recorder" +
-      ".RoundStatusTypeR\017roundStatusTypeB\014\n\n_ga" +
-      "me_typeB\017\n\r_game_subtypeB\013\n\t_supplierB\014\n" +
-      "\n_game_codeB\017\n\r_search_afterB\020\n\016_search_" +
-      "before\"\254\001\n\022ListShiftsResponse\0228\n\014shift_r" +
-      "ecord\030\001 \003(\0132\025.recorder.ShiftRecordR\013shif" +
-      "tRecord\022\024\n\005total\030\002 \001(\003R\005total\022!\n\014search_" +
-      "after\030\010 \001(\tR\013searchAfter\022#\n\rsearch_befor" +
-      "e\030\t \001(\tR\014searchBefore\"\256\001\n\027ListShoesRecor" +
-      "dResponse\0225\n\013shoe_record\030\001 \003(\0132\024.recorde" +
-      "r.ShoeRecordR\nshoeRecord\022\024\n\005total\030\002 \001(\003R" +
-      "\005total\022!\n\014search_after\030\010 \001(\tR\013searchAfte" +
-      "r\022#\n\rsearch_before\030\t \001(\tR\014searchBefore\"\262" +
-      "\001\n\030ListRoundsRecordResponse\0228\n\014round_rec" +
-      "ord\030\001 \003(\0132\025.recorder.RoundRecordR\013roundR" +
-      "ecord\022\024\n\005total\030\002 \001(\003R\005total\022!\n\014search_af" +
-      "ter\030\010 \001(\tR\013searchAfter\022#\n\rsearch_before\030" +
-      "\t \001(\tR\014searchBefore\"\363\001\n\030GetRoundPlayBack" +
-      "Response\022\035\n\nround_code\030\001 \001(\tR\troundCode\022" +
-      "5\n\010ts_start\030\020 \001(\0132\032.google.protobuf.Time" +
-      "stampR\007tsStart\022F\n\006medias\030\034 \003(\0132..recorde" +
-      "r.GetRoundPlayBackResponse.MediasEntryR\006" +
-      "medias\0329\n\013MediasEntry\022\020\n\003key\030\001 \001(\tR\003key\022" +
-      "\024\n\005value\030\002 \001(\tR\005value:\0028\001\"U\n\027GetRoundsBy" +
-      "ShoeResponse\022:\n\rround_records\030\001 \003(\0132\025.re" +
-      "corder.RoundResultR\014roundRecords\"\372\006\n\013Rou" +
-      "ndResult\022\033\n\tgame_code\030\006 \001(\tR\010gameCode\022\035\n" +
-      "\nshift_code\030\010 \001(\tR\tshiftCode\022\037\n\013shift_ro" +
-      "und\030\t \001(\003R\nshiftRound\022\033\n\tshoe_code\030\n \001(\t" +
-      "R\010shoeCode\022\035\n\nshoe_round\030\013 \001(\003R\tshoeRoun" +
-      "d\022\035\n\nround_code\030\014 \001(\tR\troundCode\0225\n\010ts_s" +
-      "tart\030\020 \001(\0132\032.google.protobuf.TimestampR\007" +
-      "tsStart\022S\n\005seats\030\030 \003(\0132 .recorder.RoundR" +
-      "esult.SeatsEntryB\033\232\204\236\003\026bson:\"seats,omite" +
-      "mpty\"R\005seats\022\025\n\006is_end\030\022 \001(\010R\005isEnd\022N\n\006t" +
-      "s_end\030\023 \001(\0132\032.google.protobuf.TimestampB" +
-      "\033\232\204\236\003\026bson:\"tsEnd,omitempty\"R\005tsEnd\0229\n\006c" +
-      "ancel\030\024 \001(\010B\034\232\204\236\003\027bson:\"cancel,omitempty" +
-      "\"H\000R\006cancel\210\001\001\022F\n\013cancel_code\030\025 \001(\tB \232\204\236" +
-      "\003\033bson:\"cancelCode,omitempty\"H\001R\ncancelC" +
-      "ode\210\001\001\022O\n\016cancel_message\030\026 \001(\tB#\232\204\236\003\036bso" +
-      "n:\"cancelMessage,omitempty\"H\002R\rcancelMes" +
-      "sage\210\001\001\0229\n\006medias\030\034 \003(\0132!.recorder.Round" +
-      "Result.MediasEntryR\006medias\032H\n\nSeatsEntry" +
-      "\022\020\n\003key\030\001 \001(\005R\003key\022$\n\005value\030\002 \001(\0132\016.reco" +
-      "rder.SeatR\005value:\0028\001\0329\n\013MediasEntry\022\020\n\003k" +
-      "ey\030\001 \001(\tR\003key\022\024\n\005value\030\002 \001(\tR\005value:\0028\001B" +
-      "\t\n\007_cancelB\016\n\014_cancel_codeB\021\n\017_cancel_me" +
-      "ssage\"R\n\020LiveStreamParams\022\022\n\004code\030\001 \001(\tR" +
-      "\004code\022\020\n\003app\030\002 \001(\tR\003app\022\030\n\007channel\030\003 \001(\t" +
-      "R\007channel\"\271\013\n\013GameProvide\022\032\n\010supplier\030\002 " +
-      "\001(\tR\010supplier\022\033\n\tgame_type\030\003 \001(\tR\010gameTy" +
-      "pe\022!\n\014game_subtype\030\004 \001(\tR\013gameSubtype\022\033\n" +
-      "\tgame_code\030\006 \001(\tR\010gameCode\0223\n\004tags\030\r \003(\013" +
-      "2\037.recorder.GameProvide.TagsEntryR\004tags\022" +
-      "0\n\005state\030\021 \001(\0162\032.recorder.GameProvideSta" +
-      "teR\005state\022<\n\007players\030\031 \003(\0132\".recorder.Ga" +
-      "meProvide.PlayersEntryR\007players\022<\n\007deale" +
-      "rs\030\032 \003(\0132\".recorder.GameProvide.DealersE" +
-      "ntryR\007dealers\022I\n\014players_name\030\036 \003(\0132&.re" +
-      "corder.GameProvide.PlayersNameEntryR\013pla" +
-      "yersName\022O\n\016players_avatar\030\037 \003(\0132(.recor" +
-      "der.GameProvide.PlayersAvatarEntryR\rplay" +
-      "ersAvatar\022L\n\rplayers_birth\030  \003(\0132\'.recor" +
-      "der.GameProvide.PlayersBirthEntryR\014playe" +
-      "rsBirth\022U\n\020players_location\030! \003(\0132*.reco" +
-      "rder.GameProvide.PlayersLocationEntryR\017p" +
-      "layersLocation\0229\n\006medias\030\034 \003(\0132!.recorde" +
-      "r.GameProvide.MediasEntryR\006medias\022I\n\014liv" +
-      "e_streams\030\035 \003(\0132&.recorder.GameProvide.L" +
-      "iveStreamsEntryR\013liveStreams\022&\n\017last_rou" +
-      "nd_code\030\014 \001(\tR\rlastRoundCode\0327\n\tTagsEntr" +
-      "y\022\020\n\003key\030\001 \001(\tR\003key\022\024\n\005value\030\002 \001(\tR\005valu" +
-      "e:\0028\001\032:\n\014PlayersEntry\022\020\n\003key\030\001 \001(\005R\003key\022" +
-      "\024\n\005value\030\002 \001(\tR\005value:\0028\001\032L\n\014DealersEntr" +
-      "y\022\020\n\003key\030\001 \001(\005R\003key\022&\n\005value\030\002 \001(\0132\020.rec" +
-      "order.DealerR\005value:\0028\001\032>\n\020PlayersNameEn" +
-      "try\022\020\n\003key\030\001 \001(\tR\003key\022\024\n\005value\030\002 \001(\tR\005va" +
-      "lue:\0028\001\032@\n\022PlayersAvatarEntry\022\020\n\003key\030\001 \001" +
-      "(\tR\003key\022\024\n\005value\030\002 \001(\tR\005value:\0028\001\032?\n\021Pla" +
-      "yersBirthEntry\022\020\n\003key\030\001 \001(\tR\003key\022\024\n\005valu" +
-      "e\030\002 \001(\tR\005value:\0028\001\032B\n\024PlayersLocationEnt" +
-      "ry\022\020\n\003key\030\001 \001(\tR\003key\022\024\n\005value\030\002 \001(\tR\005val" +
-      "ue:\0028\001\0329\n\013MediasEntry\022\020\n\003key\030\001 \001(\tR\003key\022" +
-      "\024\n\005value\030\002 \001(\tR\005value:\0028\001\032Z\n\020LiveStreams" +
-      "Entry\022\020\n\003key\030\001 \001(\tR\003key\0220\n\005value\030\002 \001(\0132\032" +
-      ".recorder.LiveStreamParamsR\005value:\0028\001\"\022\n" +
-      "\020ListGamesRequest\"O\n\021ListGamesResponse\022:" +
-      "\n\rgame_provides\030\001 \003(\0132\025.recorder.GamePro" +
-      "videR\014gameProvides\"^\n\021VerifyGameRequest\022" +
-      "\033\n\tgame_code\030\001 \001(\tR\010gameCode\022\030\n\007pattern\030" +
-      "\002 \003(\tR\007pattern\022\022\n\004name\030\003 \001(\tR\004name\"\262\001\n\027I" +
-      "nputLuckyRecordRequest\022\033\n\tgame_type\030\001 \001(" +
-      "\tR\010gameType\022\033\n\tgame_code\030\002 \001(\tR\010gameCode" +
-      "\022\035\n\nround_shoe\030\003 \001(\tR\troundShoe\022\035\n\nround" +
-      "_code\030\004 \001(\tR\troundCode\022\037\n\013round_lucky\030\005 " +
-      "\001(\tR\nroundLucky\"2\n\030InputLuckyRecordRespo" +
-      "nse\022\026\n\006status\030\001 \001(\tR\006status\"\356\001\n\032GamblerI" +
-      "nstructionsRequest\022\033\n\tgame_code\030\001 \001(\tR\010g" +
-      "ameCode\022\026\n\006player\030\002 \001(\tR\006player\022Z\n\014instr" +
-      "uctions\030\003 \003(\01326.recorder.GamblerInstruct" +
-      "ionsRequest.InstructionsEntryR\014instructi" +
-      "ons\032?\n\021InstructionsEntry\022\020\n\003key\030\001 \001(\tR\003k" +
-      "ey\022\024\n\005value\030\002 \001(\tR\005value:\0028\001\"\316\002\n\007Article" +
-      "\022\024\n\005title\030\001 \001(\tR\005title\022\032\n\010subtitle\030\002 \001(\t" +
-      "R\010subtitle\022\022\n\004text\030\003 \001(\tR\004text\0225\n\006medias" +
-      "\030\004 \003(\0132\035.recorder.Article.MediasEntryR\006m" +
-      "edias\022;\n\010sections\030\005 \003(\0132\037.recorder.Artic" +
-      "le.SectionsEntryR\010sections\0329\n\013MediasEntr" +
-      "y\022\020\n\003key\030\001 \001(\tR\003key\022\024\n\005value\030\002 \001(\tR\005valu" +
-      "e:\0028\001\032N\n\rSectionsEntry\022\020\n\003key\030\001 \001(\tR\003key" +
-      "\022\'\n\005value\030\002 \001(\0132\021.recorder.ArticleR\005valu" +
-      "e:\0028\001\"\315\002\n\006Dealer\022\022\n\004code\030\001 \001(\tR\004code\022\022\n\004" +
-      "name\030\002 \001(\tR\004name\022\020\n\003age\030\003 \001(\tR\003age\022.\n\004ta" +
-      "gs\030\004 \003(\0132\032.recorder.Dealer.TagsEntryR\004ta" +
-      "gs\022\'\n\005intro\030\005 \001(\0132\021.recorder.ArticleR\005in" +
-      "tro\022\'\n\005posts\030\006 \003(\0132\021.recorder.ArticleR\005p" +
-      "osts\022\032\n\010birthday\030\007 \001(\tR\010birthday\022\032\n\010loca" +
-      "tion\030\010 \001(\tR\010location\022\026\n\006avatar\030\t \001(\tR\006av" +
-      "atar\0327\n\tTagsEntry\022\020\n\003key\030\001 \001(\tR\003key\022\024\n\005v" +
-      "alue\030\002 \001(\tR\005value:\0028\001\"Z\n\022ListDealersRequ" +
-      "est\022\024\n\005codes\030\001 \003(\tR\005codes\022\022\n\004page\030\002 \001(\003R" +
-      "\004page\022\032\n\010pageSize\030\003 \001(\003R\010pageSize\"W\n\023Lis" +
-      "tDealersResponse\022*\n\007dealers\030\001 \003(\0132\020.reco" +
-      "rder.DealerR\007dealers\022\024\n\005total\030\002 \001(\003R\005tot" +
-      "al*\221\001\n\017RoundStatusType\022&\n\"NONE_ROUND_STA" +
-      "TUS_TYPE_UNSPECIFIED\020\000\022\034\n\030ROUND_STATUS_T" +
-      "YPE_CANCEL\020\001\022\031\n\025ROUND_STATUS_TYPE_END\020\002\022" +
-      "\035\n\031ROUND_STATUS_TYPE_NOT_END\020\003*\230\002\n\022Instr" +
-      "uctionCmdType\022%\n!NONE_INSTRUCTION_TYPE_U" +
-      "NSPECIFIED\020\000\022#\n\037INSTRUCTION_PRIVATE_CHAN" +
-      "GE_SHOE\020\001\022%\n!INSTRUCTION_PRIVATE_CHANGE_" +
-      "DEALER\020\002\022!\n\035INSTRUCTION_PRIVATE_OPEN_CAR" +
-      "D\020\003\022#\n\037INSTRUCTION_PRIVATE_ENTER_TABLE\020\004" +
-      "\022#\n\037INSTRUCTION_PRIVATE_LEAVE_TABLE\020\005\022\"\n" +
-      "\036INSTRUCTION_PRIVATE_FREE_ROUND\020\006*\306\004\n\016Ga" +
-      "meNotifyType\022 \n\034GAME_NOTIFY_TYPE_UNSPECI" +
-      "FIED\020\000\022$\n NOTIFY_GAME_PROVIDE_STATE_CHAN" +
-      "GE\020\001\022\027\n\023NOTIFY_GAME_CAPTURE\020\005\022\034\n\030NOTIFY_" +
-      "GAME_DEALER_LOGIN\020\006\022\035\n\031NOTIFY_GAME_DEALE" +
-      "R_LOGOUT\020\007\022\035\n\031NOTIFY_GAME_CHANGING_SHOE\020" +
-      "\010\022\026\n\022NOTIFY_SHIFT_START\020\t\022\024\n\020NOTIFY_SHIF" +
-      "T_END\020\n\022\025\n\021NOTIFY_SHOE_START\020\013\022\023\n\017NOTIFY" +
-      "_SHOE_END\020\014\022\026\n\022NOTIFY_ROUND_START\020\r\022\024\n\020N" +
-      "OTIFY_ROUND_BET\020\016\022\034\n\030NOTIFY_ROUND_NO_MOR" +
-      "E_BET\020\017\022\025\n\021NOTIFY_ROUND_STEP\020\020\022\027\n\023NOTIFY" +
-      "_ROUND_FINISH\020\021\022\027\n\023NOTIFY_ROUND_CANCEL\020\022" +
-      "\022\031\n\025NOTIFY_ROUND_PLAYBACK\020\023\022#\n\037NOTIFY_RO" +
-      "UND_CANCEL_AFTER_ROUND\020\024\022#\n\037NOTIFY_ROUND" +
-      "_MODIFY_AFTER_ROUND\020\025\022#\n\037NOTIFY_ROUND_FI" +
-      "NISH_AFTER_ROUND\020\026*\227\002\n\020GameProvideState\022" +
-      "\"\n\036GAME_PROVIDE_STATE_UNSPECIFIED\020\000\022\032\n\026G" +
-      "AME_PROVIDE_AVAILABLE\020\001\022$\n GAME_PROVIDE_" +
-      "MAINTEN_AFTER_ROUND\020\002\022\037\n\033GAME_PROVIDE_IN" +
-      "_MAINTENANCE\020\003\022\"\n\036GAME_PROVIDE_CLOSE_AFT" +
-      "ER_ROUND\020\004\022\026\n\022GAME_PROVIDE_CLOSE\020\005\022&\n\"GA" +
-      "ME_PROVIDE_AVAILABLE_AFTER_ROUND\020\006\022\030\n\024GA" +
-      "ME_PROVIDE_STANDBY\020\0072\302\t\n\023RecorderReadSer" +
-      "vice\022e\n\nListShifts\022\034.recorder.ListRecord" +
-      "sRequest\032\034.recorder.ListShiftsResponse\"\033" +
-      "\202\323\344\223\002\025\022\023/v1/recorder/shifts\022[\n\010GetShift\022" +
-      "\024.recorder.GetRequest\032\025.recorder.ShiftRe" +
-      "cord\"\"\202\323\344\223\002\034\022\032/v1/recorder/shifts/{code}" +
-      "\022p\n\017GetCurrentShift\022!.recorder.GetCurren" +
-      "tRecordRequest\032\025.recorder.ShiftRecord\"#\202" +
-      "\323\344\223\002\035\022\033/v1/recorder/shifts:current\022g\n\010Li" +
-      "stShoe\022\034.recorder.ListRecordsRequest\032!.r" +
-      "ecorder.ListShoesRecordResponse\"\032\202\323\344\223\002\024\022" +
-      "\022/v1/provider/shoes\022X\n\007GetShoe\022\024.recorde" +
-      "r.GetRequest\032\024.recorder.ShoeRecord\"!\202\323\344\223" +
-      "\002\033\022\031/v1/recorder/shoes/{code}\022m\n\016GetCurr" +
-      "entShoe\022!.recorder.GetCurrentRecordReque" +
-      "st\032\024.recorder.ShoeRecord\"\"\202\323\344\223\002\034\022\032/v1/re" +
-      "corder/shoes:current\022\205\001\n\017GetRoundsByShoe" +
-      "\022 .recorder.GetRoundsByShoeRequest\032!.rec" +
-      "order.GetRoundsByShoeResponse\"-\202\323\344\223\002\'\022%/" +
-      "v1/recorder/shoes/{shoe_code}/rounds\022k\n\n" +
-      "ListRounds\022\034.recorder.ListRecordsRequest" +
-      "\032\".recorder.ListRoundsRecordResponse\"\033\202\323" +
-      "\344\223\002\025\022\023/v1/provider/rounds\022[\n\010GetRound\022\024." +
-      "recorder.GetRequest\032\025.recorder.RoundReco" +
-      "rd\"\"\202\323\344\223\002\034\022\032/v1/recorder/rounds/{code}\022p" +
-      "\n\017GetCurrentRound\022!.recorder.GetCurrentR" +
-      "ecordRequest\032\025.recorder.RoundRecord\"#\202\323\344" +
-      "\223\002\035\022\033/v1/recorder/rounds:current\022\177\n\020GetP" +
-      "layBackRound\022!.recorder.GetRoundPlayBack" +
-      "Request\032\".recorder.GetRoundPlayBackRespo" +
-      "nse\"$\202\323\344\223\002\036\022\034/v1/recorder/playback/{code" +
-      "}2\240\006\n\017ProviderService\022`\n\tListGames\022\032.rec" +
-      "order.ListGamesRequest\032\033.recorder.ListGa" +
-      "mesResponse\"\032\202\323\344\223\002\024\022\022/v1/provider/games\022" +
-      "Z\n\010GetGames\022\024.recorder.GetRequest\032\025.reco" +
-      "rder.GameProvide\"!\202\323\344\223\002\033\022\031/v1/provider/g" +
-      "ames/{code}\022s\n\nVerifyGame\022\033.recorder.Ver" +
-      "ifyGameRequest\032\026.google.protobuf.Empty\"0" +
-      "\202\323\344\223\002*\"%/v1/provider/games/{game_code}:v" +
-      "erify:\001*\022\205\001\n\020InputLuckyRecord\022!.recorder" +
-      ".InputLuckyRecordRequest\032\".recorder.Inpu" +
-      "tLuckyRecordResponse\"*\202\323\344\223\002$\"\037/v1/provid" +
-      "er/luckyRecords/input:\001*\022\212\001\n\023GamblerInst" +
-      "ructions\022$.recorder.GamblerInstructionsR" +
-      "equest\032\025.recorder.RoundRecord\"6\202\323\344\223\0020\"+/" +
-      "v1/provider/games/{game_code}:instructio" +
-      "ns:\001*\022k\n\013ListDealers\022\034.recorder.ListDeal" +
-      "ersRequest\032\035.recorder.ListDealersRespons" +
-      "e\"\037\202\323\344\223\002\031\"\024/v1/provider/dealers:\001*\022X\n\tGe" +
-      "tDealer\022\024.recorder.GetRequest\032\020.recorder" +
-      ".Dealer\"#\202\323\344\223\002\035\022\033/v1/provider/dealers/{c" +
-      "ode}B\236\001\n\033com.wecasino.proto.recorderB\rPr" +
-      "oviderProtoP\001Z0github.com/wecasino/wecas" +
-      "ino-proto/pbgo/recorder\242\002\003RXX\252\002\010Recorder" +
-      "\312\002\010Recorder\342\002\024Recorder\\GPBMetadata\352\002\010Rec" +
-      "orderb\006proto3"
+      "\tgame_code\030\006 \001(\tH\003R\010gameCode\210\001\001\022\"\n\ntable" +
+      "_code\030\007 \001(\tH\004R\ttableCode\210\001\001\022&\n\014search_af" +
+      "ter\030\010 \001(\tH\005R\013searchAfter\210\001\001\022(\n\rsearch_be" +
+      "fore\030\t \001(\tH\006R\014searchBefore\210\001\001\022\022\n\004page\030\n " +
+      "\001(\003R\004page\022\033\n\tpage_size\030\013 \001(\003R\010pageSize\022E" +
+      "\n\021round_status_type\030\014 \001(\0162\031.recorder.Rou" +
+      "ndStatusTypeR\017roundStatusTypeB\014\n\n_game_t" +
+      "ypeB\017\n\r_game_subtypeB\013\n\t_supplierB\014\n\n_ga" +
+      "me_codeB\r\n\013_table_codeB\017\n\r_search_afterB" +
+      "\020\n\016_search_before\"\254\001\n\022ListShiftsResponse" +
+      "\0228\n\014shift_record\030\001 \003(\0132\025.recorder.ShiftR" +
+      "ecordR\013shiftRecord\022\024\n\005total\030\002 \001(\003R\005total" +
+      "\022!\n\014search_after\030\010 \001(\tR\013searchAfter\022#\n\rs" +
+      "earch_before\030\t \001(\tR\014searchBefore\"\256\001\n\027Lis" +
+      "tShoesRecordResponse\0225\n\013shoe_record\030\001 \003(" +
+      "\0132\024.recorder.ShoeRecordR\nshoeRecord\022\024\n\005t" +
+      "otal\030\002 \001(\003R\005total\022!\n\014search_after\030\010 \001(\tR" +
+      "\013searchAfter\022#\n\rsearch_before\030\t \001(\tR\014sea" +
+      "rchBefore\"\262\001\n\030ListRoundsRecordResponse\0228" +
+      "\n\014round_record\030\001 \003(\0132\025.recorder.RoundRec" +
+      "ordR\013roundRecord\022\024\n\005total\030\002 \001(\003R\005total\022!" +
+      "\n\014search_after\030\010 \001(\tR\013searchAfter\022#\n\rsea" +
+      "rch_before\030\t \001(\tR\014searchBefore\"\363\001\n\030GetRo" +
+      "undPlayBackResponse\022\035\n\nround_code\030\001 \001(\tR" +
+      "\troundCode\0225\n\010ts_start\030\020 \001(\0132\032.google.pr" +
+      "otobuf.TimestampR\007tsStart\022F\n\006medias\030\034 \003(" +
+      "\0132..recorder.GetRoundPlayBackResponse.Me" +
+      "diasEntryR\006medias\0329\n\013MediasEntry\022\020\n\003key\030" +
+      "\001 \001(\tR\003key\022\024\n\005value\030\002 \001(\tR\005value:\0028\001\"U\n\027" +
+      "GetRoundsByShoeResponse\022:\n\rround_records" +
+      "\030\001 \003(\0132\025.recorder.RoundResultR\014roundReco" +
+      "rds\"\372\006\n\013RoundResult\022\033\n\tgame_code\030\006 \001(\tR\010" +
+      "gameCode\022\035\n\nshift_code\030\010 \001(\tR\tshiftCode\022" +
+      "\037\n\013shift_round\030\t \001(\003R\nshiftRound\022\033\n\tshoe" +
+      "_code\030\n \001(\tR\010shoeCode\022\035\n\nshoe_round\030\013 \001(" +
+      "\003R\tshoeRound\022\035\n\nround_code\030\014 \001(\tR\troundC" +
+      "ode\0225\n\010ts_start\030\020 \001(\0132\032.google.protobuf." +
+      "TimestampR\007tsStart\022S\n\005seats\030\030 \003(\0132 .reco" +
+      "rder.RoundResult.SeatsEntryB\033\232\204\236\003\026bson:\"" +
+      "seats,omitempty\"R\005seats\022\025\n\006is_end\030\022 \001(\010R" +
+      "\005isEnd\022N\n\006ts_end\030\023 \001(\0132\032.google.protobuf" +
+      ".TimestampB\033\232\204\236\003\026bson:\"tsEnd,omitempty\"R" +
+      "\005tsEnd\0229\n\006cancel\030\024 \001(\010B\034\232\204\236\003\027bson:\"cance" +
+      "l,omitempty\"H\000R\006cancel\210\001\001\022F\n\013cancel_code" +
+      "\030\025 \001(\tB \232\204\236\003\033bson:\"cancelCode,omitempty\"" +
+      "H\001R\ncancelCode\210\001\001\022O\n\016cancel_message\030\026 \001(" +
+      "\tB#\232\204\236\003\036bson:\"cancelMessage,omitempty\"H\002" +
+      "R\rcancelMessage\210\001\001\0229\n\006medias\030\034 \003(\0132!.rec" +
+      "order.RoundResult.MediasEntryR\006medias\032H\n" +
+      "\nSeatsEntry\022\020\n\003key\030\001 \001(\005R\003key\022$\n\005value\030\002" +
+      " \001(\0132\016.recorder.SeatR\005value:\0028\001\0329\n\013Media" +
+      "sEntry\022\020\n\003key\030\001 \001(\tR\003key\022\024\n\005value\030\002 \001(\tR" +
+      "\005value:\0028\001B\t\n\007_cancelB\016\n\014_cancel_codeB\021\n" +
+      "\017_cancel_message\"R\n\020LiveStreamParams\022\022\n\004" +
+      "code\030\001 \001(\tR\004code\022\020\n\003app\030\002 \001(\tR\003app\022\030\n\007ch" +
+      "annel\030\003 \001(\tR\007channel\"\271\013\n\013GameProvide\022\032\n\010" +
+      "supplier\030\002 \001(\tR\010supplier\022\033\n\tgame_type\030\003 " +
+      "\001(\tR\010gameType\022!\n\014game_subtype\030\004 \001(\tR\013gam" +
+      "eSubtype\022\033\n\tgame_code\030\006 \001(\tR\010gameCode\0223\n" +
+      "\004tags\030\r \003(\0132\037.recorder.GameProvide.TagsE" +
+      "ntryR\004tags\0220\n\005state\030\021 \001(\0162\032.recorder.Gam" +
+      "eProvideStateR\005state\022<\n\007players\030\031 \003(\0132\"." +
+      "recorder.GameProvide.PlayersEntryR\007playe" +
+      "rs\022<\n\007dealers\030\032 \003(\0132\".recorder.GameProvi" +
+      "de.DealersEntryR\007dealers\022I\n\014players_name" +
+      "\030\036 \003(\0132&.recorder.GameProvide.PlayersNam" +
+      "eEntryR\013playersName\022O\n\016players_avatar\030\037 " +
+      "\003(\0132(.recorder.GameProvide.PlayersAvatar" +
+      "EntryR\rplayersAvatar\022L\n\rplayers_birth\030  " +
+      "\003(\0132\'.recorder.GameProvide.PlayersBirthE" +
+      "ntryR\014playersBirth\022U\n\020players_location\030!" +
+      " \003(\0132*.recorder.GameProvide.PlayersLocat" +
+      "ionEntryR\017playersLocation\0229\n\006medias\030\034 \003(" +
+      "\0132!.recorder.GameProvide.MediasEntryR\006me" +
+      "dias\022I\n\014live_streams\030\035 \003(\0132&.recorder.Ga" +
+      "meProvide.LiveStreamsEntryR\013liveStreams\022" +
+      "&\n\017last_round_code\030\014 \001(\tR\rlastRoundCode\032" +
+      "7\n\tTagsEntry\022\020\n\003key\030\001 \001(\tR\003key\022\024\n\005value\030" +
+      "\002 \001(\tR\005value:\0028\001\032:\n\014PlayersEntry\022\020\n\003key\030" +
+      "\001 \001(\005R\003key\022\024\n\005value\030\002 \001(\tR\005value:\0028\001\032L\n\014" +
+      "DealersEntry\022\020\n\003key\030\001 \001(\005R\003key\022&\n\005value\030" +
+      "\002 \001(\0132\020.recorder.DealerR\005value:\0028\001\032>\n\020Pl" +
+      "ayersNameEntry\022\020\n\003key\030\001 \001(\tR\003key\022\024\n\005valu" +
+      "e\030\002 \001(\tR\005value:\0028\001\032@\n\022PlayersAvatarEntry" +
+      "\022\020\n\003key\030\001 \001(\tR\003key\022\024\n\005value\030\002 \001(\tR\005value" +
+      ":\0028\001\032?\n\021PlayersBirthEntry\022\020\n\003key\030\001 \001(\tR\003" +
+      "key\022\024\n\005value\030\002 \001(\tR\005value:\0028\001\032B\n\024Players" +
+      "LocationEntry\022\020\n\003key\030\001 \001(\tR\003key\022\024\n\005value" +
+      "\030\002 \001(\tR\005value:\0028\001\0329\n\013MediasEntry\022\020\n\003key\030" +
+      "\001 \001(\tR\003key\022\024\n\005value\030\002 \001(\tR\005value:\0028\001\032Z\n\020" +
+      "LiveStreamsEntry\022\020\n\003key\030\001 \001(\tR\003key\0220\n\005va" +
+      "lue\030\002 \001(\0132\032.recorder.LiveStreamParamsR\005v" +
+      "alue:\0028\001\"\022\n\020ListGamesRequest\"O\n\021ListGame" +
+      "sResponse\022:\n\rgame_provides\030\001 \003(\0132\025.recor" +
+      "der.GameProvideR\014gameProvides\"^\n\021VerifyG" +
+      "ameRequest\022\033\n\tgame_code\030\001 \001(\tR\010gameCode\022" +
+      "\030\n\007pattern\030\002 \003(\tR\007pattern\022\022\n\004name\030\003 \001(\tR" +
+      "\004name\"\262\001\n\027InputLuckyRecordRequest\022\033\n\tgam" +
+      "e_type\030\001 \001(\tR\010gameType\022\033\n\tgame_code\030\002 \001(" +
+      "\tR\010gameCode\022\035\n\nround_shoe\030\003 \001(\tR\troundSh" +
+      "oe\022\035\n\nround_code\030\004 \001(\tR\troundCode\022\037\n\013rou" +
+      "nd_lucky\030\005 \001(\tR\nroundLucky\"2\n\030InputLucky" +
+      "RecordResponse\022\026\n\006status\030\001 \001(\tR\006status\"\356" +
+      "\001\n\032GamblerInstructionsRequest\022\033\n\tgame_co" +
+      "de\030\001 \001(\tR\010gameCode\022\026\n\006player\030\002 \001(\tR\006play" +
+      "er\022Z\n\014instructions\030\003 \003(\01326.recorder.Gamb" +
+      "lerInstructionsRequest.InstructionsEntry" +
+      "R\014instructions\032?\n\021InstructionsEntry\022\020\n\003k" +
+      "ey\030\001 \001(\tR\003key\022\024\n\005value\030\002 \001(\tR\005value:\0028\001\"" +
+      "\316\002\n\007Article\022\024\n\005title\030\001 \001(\tR\005title\022\032\n\010sub" +
+      "title\030\002 \001(\tR\010subtitle\022\022\n\004text\030\003 \001(\tR\004tex" +
+      "t\0225\n\006medias\030\004 \003(\0132\035.recorder.Article.Med" +
+      "iasEntryR\006medias\022;\n\010sections\030\005 \003(\0132\037.rec" +
+      "order.Article.SectionsEntryR\010sections\0329\n" +
+      "\013MediasEntry\022\020\n\003key\030\001 \001(\tR\003key\022\024\n\005value\030" +
+      "\002 \001(\tR\005value:\0028\001\032N\n\rSectionsEntry\022\020\n\003key" +
+      "\030\001 \001(\tR\003key\022\'\n\005value\030\002 \001(\0132\021.recorder.Ar" +
+      "ticleR\005value:\0028\001\"\315\002\n\006Dealer\022\022\n\004code\030\001 \001(" +
+      "\tR\004code\022\022\n\004name\030\002 \001(\tR\004name\022\020\n\003age\030\003 \001(\t" +
+      "R\003age\022.\n\004tags\030\004 \003(\0132\032.recorder.Dealer.Ta" +
+      "gsEntryR\004tags\022\'\n\005intro\030\005 \001(\0132\021.recorder." +
+      "ArticleR\005intro\022\'\n\005posts\030\006 \003(\0132\021.recorder" +
+      ".ArticleR\005posts\022\032\n\010birthday\030\007 \001(\tR\010birth" +
+      "day\022\032\n\010location\030\010 \001(\tR\010location\022\026\n\006avata" +
+      "r\030\t \001(\tR\006avatar\0327\n\tTagsEntry\022\020\n\003key\030\001 \001(" +
+      "\tR\003key\022\024\n\005value\030\002 \001(\tR\005value:\0028\001\"Z\n\022List" +
+      "DealersRequest\022\024\n\005codes\030\001 \003(\tR\005codes\022\022\n\004" +
+      "page\030\002 \001(\003R\004page\022\032\n\010pageSize\030\003 \001(\003R\010page" +
+      "Size\"W\n\023ListDealersResponse\022*\n\007dealers\030\001" +
+      " \003(\0132\020.recorder.DealerR\007dealers\022\024\n\005total" +
+      "\030\002 \001(\003R\005total*\221\001\n\017RoundStatusType\022&\n\"NON" +
+      "E_ROUND_STATUS_TYPE_UNSPECIFIED\020\000\022\034\n\030ROU" +
+      "ND_STATUS_TYPE_CANCEL\020\001\022\031\n\025ROUND_STATUS_" +
+      "TYPE_END\020\002\022\035\n\031ROUND_STATUS_TYPE_NOT_END\020" +
+      "\003*\230\002\n\022InstructionCmdType\022%\n!NONE_INSTRUC" +
+      "TION_TYPE_UNSPECIFIED\020\000\022#\n\037INSTRUCTION_P" +
+      "RIVATE_CHANGE_SHOE\020\001\022%\n!INSTRUCTION_PRIV" +
+      "ATE_CHANGE_DEALER\020\002\022!\n\035INSTRUCTION_PRIVA" +
+      "TE_OPEN_CARD\020\003\022#\n\037INSTRUCTION_PRIVATE_EN" +
+      "TER_TABLE\020\004\022#\n\037INSTRUCTION_PRIVATE_LEAVE" +
+      "_TABLE\020\005\022\"\n\036INSTRUCTION_PRIVATE_FREE_ROU" +
+      "ND\020\006*\306\004\n\016GameNotifyType\022 \n\034GAME_NOTIFY_T" +
+      "YPE_UNSPECIFIED\020\000\022$\n NOTIFY_GAME_PROVIDE" +
+      "_STATE_CHANGE\020\001\022\027\n\023NOTIFY_GAME_CAPTURE\020\005" +
+      "\022\034\n\030NOTIFY_GAME_DEALER_LOGIN\020\006\022\035\n\031NOTIFY" +
+      "_GAME_DEALER_LOGOUT\020\007\022\035\n\031NOTIFY_GAME_CHA" +
+      "NGING_SHOE\020\010\022\026\n\022NOTIFY_SHIFT_START\020\t\022\024\n\020" +
+      "NOTIFY_SHIFT_END\020\n\022\025\n\021NOTIFY_SHOE_START\020" +
+      "\013\022\023\n\017NOTIFY_SHOE_END\020\014\022\026\n\022NOTIFY_ROUND_S" +
+      "TART\020\r\022\024\n\020NOTIFY_ROUND_BET\020\016\022\034\n\030NOTIFY_R" +
+      "OUND_NO_MORE_BET\020\017\022\025\n\021NOTIFY_ROUND_STEP\020" +
+      "\020\022\027\n\023NOTIFY_ROUND_FINISH\020\021\022\027\n\023NOTIFY_ROU" +
+      "ND_CANCEL\020\022\022\031\n\025NOTIFY_ROUND_PLAYBACK\020\023\022#" +
+      "\n\037NOTIFY_ROUND_CANCEL_AFTER_ROUND\020\024\022#\n\037N" +
+      "OTIFY_ROUND_MODIFY_AFTER_ROUND\020\025\022#\n\037NOTI" +
+      "FY_ROUND_FINISH_AFTER_ROUND\020\026*\227\002\n\020GamePr" +
+      "ovideState\022\"\n\036GAME_PROVIDE_STATE_UNSPECI" +
+      "FIED\020\000\022\032\n\026GAME_PROVIDE_AVAILABLE\020\001\022$\n GA" +
+      "ME_PROVIDE_MAINTEN_AFTER_ROUND\020\002\022\037\n\033GAME" +
+      "_PROVIDE_IN_MAINTENANCE\020\003\022\"\n\036GAME_PROVID" +
+      "E_CLOSE_AFTER_ROUND\020\004\022\026\n\022GAME_PROVIDE_CL" +
+      "OSE\020\005\022&\n\"GAME_PROVIDE_AVAILABLE_AFTER_RO" +
+      "UND\020\006\022\030\n\024GAME_PROVIDE_STANDBY\020\0072\302\t\n\023Reco" +
+      "rderReadService\022e\n\nListShifts\022\034.recorder" +
+      ".ListRecordsRequest\032\034.recorder.ListShift" +
+      "sResponse\"\033\202\323\344\223\002\025\022\023/v1/recorder/shifts\022[" +
+      "\n\010GetShift\022\024.recorder.GetRequest\032\025.recor" +
+      "der.ShiftRecord\"\"\202\323\344\223\002\034\022\032/v1/recorder/sh" +
+      "ifts/{code}\022p\n\017GetCurrentShift\022!.recorde" +
+      "r.GetCurrentRecordRequest\032\025.recorder.Shi" +
+      "ftRecord\"#\202\323\344\223\002\035\022\033/v1/recorder/shifts:cu" +
+      "rrent\022g\n\010ListShoe\022\034.recorder.ListRecords" +
+      "Request\032!.recorder.ListShoesRecordRespon" +
+      "se\"\032\202\323\344\223\002\024\022\022/v1/provider/shoes\022X\n\007GetSho" +
+      "e\022\024.recorder.GetRequest\032\024.recorder.ShoeR" +
+      "ecord\"!\202\323\344\223\002\033\022\031/v1/recorder/shoes/{code}" +
+      "\022m\n\016GetCurrentShoe\022!.recorder.GetCurrent" +
+      "RecordRequest\032\024.recorder.ShoeRecord\"\"\202\323\344" +
+      "\223\002\034\022\032/v1/recorder/shoes:current\022\205\001\n\017GetR" +
+      "oundsByShoe\022 .recorder.GetRoundsByShoeRe" +
+      "quest\032!.recorder.GetRoundsByShoeResponse" +
+      "\"-\202\323\344\223\002\'\022%/v1/recorder/shoes/{shoe_code}" +
+      "/rounds\022k\n\nListRounds\022\034.recorder.ListRec" +
+      "ordsRequest\032\".recorder.ListRoundsRecordR" +
+      "esponse\"\033\202\323\344\223\002\025\022\023/v1/provider/rounds\022[\n\010" +
+      "GetRound\022\024.recorder.GetRequest\032\025.recorde" +
+      "r.RoundRecord\"\"\202\323\344\223\002\034\022\032/v1/recorder/roun" +
+      "ds/{code}\022p\n\017GetCurrentRound\022!.recorder." +
+      "GetCurrentRecordRequest\032\025.recorder.Round" +
+      "Record\"#\202\323\344\223\002\035\022\033/v1/recorder/rounds:curr" +
+      "ent\022\177\n\020GetPlayBackRound\022!.recorder.GetRo" +
+      "undPlayBackRequest\032\".recorder.GetRoundPl" +
+      "ayBackResponse\"$\202\323\344\223\002\036\022\034/v1/recorder/pla" +
+      "yback/{code}2\240\006\n\017ProviderService\022`\n\tList" +
+      "Games\022\032.recorder.ListGamesRequest\032\033.reco" +
+      "rder.ListGamesResponse\"\032\202\323\344\223\002\024\022\022/v1/prov" +
+      "ider/games\022Z\n\010GetGames\022\024.recorder.GetReq" +
+      "uest\032\025.recorder.GameProvide\"!\202\323\344\223\002\033\022\031/v1" +
+      "/provider/games/{code}\022s\n\nVerifyGame\022\033.r" +
+      "ecorder.VerifyGameRequest\032\026.google.proto" +
+      "buf.Empty\"0\202\323\344\223\002*\"%/v1/provider/games/{g" +
+      "ame_code}:verify:\001*\022\205\001\n\020InputLuckyRecord" +
+      "\022!.recorder.InputLuckyRecordRequest\032\".re" +
+      "corder.InputLuckyRecordResponse\"*\202\323\344\223\002$\"" +
+      "\037/v1/provider/luckyRecords/input:\001*\022\212\001\n\023" +
+      "GamblerInstructions\022$.recorder.GamblerIn" +
+      "structionsRequest\032\025.recorder.RoundRecord" +
+      "\"6\202\323\344\223\0020\"+/v1/provider/games/{game_code}" +
+      ":instructions:\001*\022k\n\013ListDealers\022\034.record" +
+      "er.ListDealersRequest\032\035.recorder.ListDea" +
+      "lersResponse\"\037\202\323\344\223\002\031\"\024/v1/provider/deale" +
+      "rs:\001*\022X\n\tGetDealer\022\024.recorder.GetRequest" +
+      "\032\020.recorder.Dealer\"#\202\323\344\223\002\035\022\033/v1/provider" +
+      "/dealers/{code}B\236\001\n\033com.wecasino.proto.r" +
+      "ecorderB\rProviderProtoP\001Z0github.com/wec" +
+      "asino/wecasino-proto/pbgo/recorder\242\002\003RXX" +
+      "\252\002\010Recorder\312\002\010Recorder\342\002\024Recorder\\GPBMet" +
+      "adata\352\002\010Recorderb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -495,7 +496,7 @@ public final class ProviderProto {
     internal_static_recorder_ListRecordsRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_recorder_ListRecordsRequest_descriptor,
-        new java.lang.String[] { "TsFrom", "TsTo", "GameType", "GameSubtype", "Supplier", "GameCode", "SearchAfter", "SearchBefore", "Page", "PageSize", "RoundStatusType", });
+        new java.lang.String[] { "TsFrom", "TsTo", "GameType", "GameSubtype", "Supplier", "GameCode", "TableCode", "SearchAfter", "SearchBefore", "Page", "PageSize", "RoundStatusType", });
     internal_static_recorder_ListShiftsResponse_descriptor =
       getDescriptor().getMessageTypes().get(5);
     internal_static_recorder_ListShiftsResponse_fieldAccessorTable = new

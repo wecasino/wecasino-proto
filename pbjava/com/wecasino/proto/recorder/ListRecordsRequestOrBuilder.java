@@ -169,6 +169,35 @@ public interface ListRecordsRequestOrBuilder extends
 
   /**
    * <pre>
+   * 桌代碼
+   * </pre>
+   *
+   * <code>optional string table_code = 7 [json_name = "tableCode"];</code>
+   * @return Whether the tableCode field is set.
+   */
+  boolean hasTableCode();
+  /**
+   * <pre>
+   * 桌代碼
+   * </pre>
+   *
+   * <code>optional string table_code = 7 [json_name = "tableCode"];</code>
+   * @return The tableCode.
+   */
+  java.lang.String getTableCode();
+  /**
+   * <pre>
+   * 桌代碼
+   * </pre>
+   *
+   * <code>optional string table_code = 7 [json_name = "tableCode"];</code>
+   * @return The bytes for tableCode.
+   */
+  com.google.protobuf.ByteString
+      getTableCodeBytes();
+
+  /**
+   * <pre>
    * pagination next page
    * </pre>
    *

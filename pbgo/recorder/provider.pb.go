@@ -546,6 +546,8 @@ type ListRecordsRequest struct {
 	Supplier *string `protobuf:"bytes,5,opt,name=supplier,proto3,oneof" json:"supplier" bson:"supplier" yaml:"supplier"`
 	// 遊戲代碼
 	GameCode *string `protobuf:"bytes,6,opt,name=game_code,json=gameCode,proto3,oneof" json:"gameCode" bson:"gameCode" yaml:"gameCode"`
+	// 桌代碼
+	TableCode *string `protobuf:"bytes,7,opt,name=table_code,json=tableCode,proto3,oneof" json:"tableCode" bson:"tableCode" yaml:"tableCode"`
 	// pagination next page
 	SearchAfter *string `protobuf:"bytes,8,opt,name=search_after,json=searchAfter,proto3,oneof" json:"searchAfter" bson:"searchAfter" yaml:"searchAfter"`
 	// pagination previous page
@@ -627,6 +629,13 @@ func (x *ListRecordsRequest) GetSupplier() string {
 func (x *ListRecordsRequest) GetGameCode() string {
 	if x != nil && x.GameCode != nil {
 		return *x.GameCode
+	}
+	return ""
+}
+
+func (x *ListRecordsRequest) GetTableCode() string {
+	if x != nil && x.TableCode != nil {
+		return *x.TableCode
 	}
 	return ""
 }
@@ -2065,16 +2074,18 @@ const file_recorder_provider_proto_rawDesc = "" +
 	"\tgame_code\x18\x01 \x01(\tB\x03\xe0A\x02R\bgameCode\"S\n" +
 	"\x17GetRoundPlayBackRequest\x12\x17\n" +
 	"\x04code\x18\x01 \x01(\tB\x03\xe0A\x02R\x04code\x12\x1f\n" +
-	"\bplatform\x18\x02 \x01(\tB\x03\xe0A\x02R\bplatform\"\xbf\x04\n" +
+	"\bplatform\x18\x02 \x01(\tB\x03\xe0A\x02R\bplatform\"\xf2\x04\n" +
 	"\x12ListRecordsRequest\x123\n" +
 	"\ats_from\x18\x01 \x01(\v2\x1a.google.protobuf.TimestampR\x06tsFrom\x12/\n" +
 	"\x05ts_to\x18\x02 \x01(\v2\x1a.google.protobuf.TimestampR\x04tsTo\x121\n" +
 	"\tgame_type\x18\x03 \x01(\x0e2\x0f.games.GameTypeH\x00R\bgameType\x88\x01\x01\x12&\n" +
 	"\fgame_subtype\x18\x04 \x01(\x05H\x01R\vgameSubtype\x88\x01\x01\x12\x1f\n" +
 	"\bsupplier\x18\x05 \x01(\tH\x02R\bsupplier\x88\x01\x01\x12 \n" +
-	"\tgame_code\x18\x06 \x01(\tH\x03R\bgameCode\x88\x01\x01\x12&\n" +
-	"\fsearch_after\x18\b \x01(\tH\x04R\vsearchAfter\x88\x01\x01\x12(\n" +
-	"\rsearch_before\x18\t \x01(\tH\x05R\fsearchBefore\x88\x01\x01\x12\x12\n" +
+	"\tgame_code\x18\x06 \x01(\tH\x03R\bgameCode\x88\x01\x01\x12\"\n" +
+	"\n" +
+	"table_code\x18\a \x01(\tH\x04R\ttableCode\x88\x01\x01\x12&\n" +
+	"\fsearch_after\x18\b \x01(\tH\x05R\vsearchAfter\x88\x01\x01\x12(\n" +
+	"\rsearch_before\x18\t \x01(\tH\x06R\fsearchBefore\x88\x01\x01\x12\x12\n" +
 	"\x04page\x18\n" +
 	" \x01(\x03R\x04page\x12\x1b\n" +
 	"\tpage_size\x18\v \x01(\x03R\bpageSize\x12E\n" +
@@ -2084,7 +2095,8 @@ const file_recorder_provider_proto_rawDesc = "" +
 	"\r_game_subtypeB\v\n" +
 	"\t_supplierB\f\n" +
 	"\n" +
-	"_game_codeB\x0f\n" +
+	"_game_codeB\r\n" +
+	"\v_table_codeB\x0f\n" +
 	"\r_search_afterB\x10\n" +
 	"\x0e_search_before\"\xac\x01\n" +
 	"\x12ListShiftsResponse\x128\n" +
